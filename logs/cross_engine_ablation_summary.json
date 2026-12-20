@@ -1,0 +1,600 @@
+{
+  "engine": "genesis_cpu",
+  "variants": [
+    "base",
+    "obs_bias_only",
+    "space_only",
+    "analytic",
+    "online_adapted"
+  ],
+  "notes": "Component ablation on the official split (seeds 0/1/2, 10 eps/seed = 30 eps/scenario). obs_bias_only = canonical observation-bias patch only; space_only = theta_space kp patch + encoder zero-offset correction; analytic = both; online_adapted = final verified/accepted policy.",
+  "group_objects": {
+    "mean": {
+      "base": {
+        "success": 0.26153846153846155,
+        "mean_err": 0.3009000143134666,
+        "n": 13
+      },
+      "obs_bias_only": {
+        "success": 0.2858974358974359,
+        "mean_err": 0.27643224648829806,
+        "n": 13
+      },
+      "space_only": {
+        "success": 0.2641025641025641,
+        "mean_err": 0.2989487914959846,
+        "n": 13
+      },
+      "analytic": {
+        "success": 0.45641025641025645,
+        "mean_err": 0.21778382759162015,
+        "n": 13
+      },
+      "group_analytic": {
+        "success": null,
+        "mean_err": null,
+        "n": 0
+      },
+      "online_adapted": {
+        "success": 0.5166666666666667,
+        "mean_err": 0.21858371850160996,
+        "n": 13
+      }
+    },
+    "rows": [
+      {
+        "name": "combo_01_light_slippery_kp_zero_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.39083207797293756
+        },
+        "obs_bias_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.40602338946422445
+        },
+        "space_only": {
+          "success": 0.03333333333333333,
+          "mean_err": 0.37451505106515653
+        },
+        "analytic": {
+          "success": 0.8166666666666667,
+          "mean_err": 0.09876086486220463
+        },
+        "online_adapted": {
+          "success": 0.8666666666666667,
+          "mean_err": 0.07441719044813372
+        }
+      },
+      {
+        "name": "combo_02_compliant_kp_zero_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3917053753784155
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.41226533083549216
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.4145323315685218
+        },
+        "analytic": {
+          "success": 0.1,
+          "mean_err": 0.3708296424811358
+        },
+        "online_adapted": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3917053753784155
+        }
+      },
+      {
+        "name": "combo_03_heavy_rough_zero_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.38960622398202277
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.3873178625745575
+        },
+        "space_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.38065873460529703
+        },
+        "analytic": {
+          "success": 0.03333333333333333,
+          "mean_err": 0.37644011988135645
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.3767374773744976
+        }
+      },
+      {
+        "name": "combo_04_nominal_object_kp_zero_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.3946145787178381
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.39084980583575474
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.4008902492752707
+        },
+        "analytic": {
+          "success": 0.8833333333333333,
+          "mean_err": 0.05938712952646086
+        },
+        "online_adapted": {
+          "success": 0.85,
+          "mean_err": 0.06567651455551379
+        }
+      },
+      {
+        "name": "combo_05_light_goal_kp_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.40861015286836155
+        },
+        "obs_bias_only": {
+          "success": 0.5166666666666667,
+          "mean_err": 0.14340913223237564
+        },
+        "space_only": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3755180798636879
+        },
+        "analytic": {
+          "success": 0.9,
+          "mean_err": 0.06152900552829079
+        },
+        "online_adapted": {
+          "success": 0.9,
+          "mean_err": 0.06152900552829079
+        }
+      },
+      {
+        "name": "combo_06_compliant_probe_noise_camera",
+        "suite": "combo",
+        "base": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.39293161578983393
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.401820524373962
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.39681968170420956
+        },
+        "analytic": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.4123098373801054
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.39293161578983393
+        }
+      },
+      {
+        "name": "obj_01_green_cube_nominal",
+        "suite": "objects",
+        "base": {
+          "success": 0.85,
+          "mean_err": 0.04933780715901118
+        },
+        "obs_bias_only": {
+          "success": 0.9,
+          "mean_err": 0.034361651070826414
+        },
+        "space_only": {
+          "success": 0.85,
+          "mean_err": 0.04933780715901118
+        },
+        "analytic": {
+          "success": 0.9,
+          "mean_err": 0.034361651070826414
+        },
+        "online_adapted": {
+          "success": 0.9333333333333333,
+          "mean_err": 0.03226568255887564
+        }
+      },
+      {
+        "name": "obj_02_large_green_cube",
+        "suite": "objects",
+        "base": {
+          "success": 0.2833333333333333,
+          "mean_err": 0.09779260824522155
+        },
+        "obs_bias_only": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.07363848454698953
+        },
+        "space_only": {
+          "success": 0.2833333333333333,
+          "mean_err": 0.09779260824522155
+        },
+        "analytic": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.07363848454698953
+        },
+        "online_adapted": {
+          "success": 0.7666666666666667,
+          "mean_err": 0.06422314329541814
+        }
+      },
+      {
+        "name": "obj_03_small_blue_cube_light_slippery",
+        "suite": "objects",
+        "base": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        },
+        "obs_bias_only": {
+          "success": 0.7,
+          "mean_err": 0.09147612904072393
+        },
+        "space_only": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        },
+        "analytic": {
+          "success": 0.7,
+          "mean_err": 0.09147612904072393
+        },
+        "online_adapted": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        }
+      },
+      {
+        "name": "obj_04_flat_orange_box",
+        "suite": "objects",
+        "base": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.3391176390966286
+        },
+        "space_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        },
+        "analytic": {
+          "success": 0.0,
+          "mean_err": 0.3391176390966286
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        }
+      },
+      {
+        "name": "obj_05_green_cylinder",
+        "suite": "objects",
+        "base": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.10538996447187476
+        },
+        "obs_bias_only": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        },
+        "space_only": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.10538996447187476
+        },
+        "analytic": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        },
+        "online_adapted": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        }
+      },
+      {
+        "name": "obj_06_heavy_red_cube",
+        "suite": "objects",
+        "base": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.08516340176340023
+        },
+        "obs_bias_only": {
+          "success": 0.7833333333333333,
+          "mean_err": 0.08760250618397956
+        },
+        "space_only": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.08516340176340023
+        },
+        "analytic": {
+          "success": 0.7833333333333333,
+          "mean_err": 0.08760250618397956
+        },
+        "online_adapted": {
+          "success": 0.8166666666666667,
+          "mean_err": 0.0692814333937388
+        }
+      },
+      {
+        "name": "obj_07_yellow_sphere",
+        "suite": "objects",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.7186322266202966
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        },
+        "analytic": {
+          "success": 0.0,
+          "mean_err": 0.7186322266202966
+        },
+        "online_adapted": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        }
+      }
+    ]
+  },
+  "robot_assets": {
+    "mean": {
+      "base": {
+        "success": 0.10555555555555556,
+        "mean_err": 0.27661245807932117,
+        "n": 6
+      },
+      "obs_bias_only": {
+        "success": 0.6083333333333333,
+        "mean_err": 0.1400196602410241,
+        "n": 6
+      },
+      "space_only": {
+        "success": 0.16666666666666666,
+        "mean_err": 0.23155554604637452,
+        "n": 6
+      },
+      "analytic": {
+        "success": 0.9527777777777778,
+        "mean_err": 0.02511312099266798,
+        "n": 6
+      },
+      "group_analytic": {
+        "success": null,
+        "mean_err": null,
+        "n": 0
+      },
+      "online_adapted": {
+        "success": 0.9500000000000001,
+        "mean_err": 0.025955464016777067,
+        "n": 6
+      }
+    },
+    "rows": [
+      {
+        "name": "xarm7",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.3222696475270051
+        },
+        "obs_bias_only": {
+          "success": 0.23333333333333334,
+          "mean_err": 0.24950606722506566
+        },
+        "space_only": {
+          "success": 0.16666666666666666,
+          "mean_err": 0.2659224818062231
+        },
+        "analytic": {
+          "success": 0.9666666666666667,
+          "mean_err": 0.019608831344851283
+        },
+        "online_adapted": {
+          "success": 0.9666666666666667,
+          "mean_err": 0.019608831344851283
+        }
+      },
+      {
+        "name": "kinova_gen3",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.48333333333333334,
+          "mean_err": 0.15201298441697564
+        },
+        "obs_bias_only": {
+          "success": 0.9,
+          "mean_err": 0.07394919120736874
+        },
+        "space_only": {
+          "success": 0.1,
+          "mean_err": 0.28334752704858013
+        },
+        "analytic": {
+          "success": 1.0,
+          "mean_err": 0.004301958942065148
+        },
+        "online_adapted": {
+          "success": 1.0,
+          "mean_err": 0.004301958942065148
+        }
+      },
+      {
+        "name": "kuka_iiwa_14",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.31358787853470665
+        },
+        "obs_bias_only": {
+          "success": 0.8333333333333334,
+          "mean_err": 0.07442320178003878
+        },
+        "space_only": {
+          "success": 0.25,
+          "mean_err": 0.24454941926555457
+        },
+        "analytic": {
+          "success": 0.95,
+          "mean_err": 0.035987343099720785
+        },
+        "online_adapted": {
+          "success": 0.9333333333333333,
+          "mean_err": 0.04104140124437531
+        }
+      },
+      {
+        "name": "flexiv_rizon4",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.3412443060290694
+        },
+        "obs_bias_only": {
+          "success": 0.05,
+          "mean_err": 0.28618530581620083
+        },
+        "space_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.150365614508964
+        },
+        "analytic": {
+          "success": 0.8666666666666667,
+          "mean_err": 0.04666302293667345
+        },
+        "online_adapted": {
+          "success": 0.8666666666666667,
+          "mean_err": 0.04666302293667345
+        }
+      },
+      {
+        "name": "franka_fr3",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.34005223668850093
+        },
+        "obs_bias_only": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.12105706225172758
+        },
+        "space_only": {
+          "success": 0.31666666666666665,
+          "mean_err": 0.23744023893788094
+        },
+        "analytic": {
+          "success": 0.9833333333333333,
+          "mean_err": 0.013969472517561537
+        },
+        "online_adapted": {
+          "success": 0.9833333333333333,
+          "mean_err": 0.013969472517561537
+        }
+      },
+      {
+        "name": "unitree_g1",
+        "suite": "robot_assets",
+        "base": {
+          "success": 0.13333333333333333,
+          "mean_err": 0.1905076952796694
+        },
+        "obs_bias_only": {
+          "success": 0.9166666666666666,
+          "mean_err": 0.03499713316574302
+        },
+        "space_only": {
+          "success": 0.15,
+          "mean_err": 0.20770799471104426
+        },
+        "analytic": {
+          "success": 0.95,
+          "mean_err": 0.03014809711513568
+        },
+        "online_adapted": {
+          "success": 0.95,
+          "mean_err": 0.03014809711513568
+        }
+      },
+      {
+        "name": "panda_main01_nominal",
+        "suite": "main",
+        "base": {
+          "success": 0.9,
+          "mean_err": 0.04440997805013584
+        },
+        "obs_bias_only": {
+          "success": 0.9,
+          "mean_err": 0.043543507503529276
+        },
+        "space_only": {
+          "success": 0.9,
+          "mean_err": 0.04440997805013584
+        },
+        "analytic": {
+          "success": 0.9,
+          "mean_err": 0.043543507503529276
+        },
+        "online_adapted": {
+          "success": 0.9,
+          "mean_err": 0.04440997805013584
+        }
+      }
+    ]
+  },
+  "panda_main01_nominal": {
+    "genesis_base_nominal": 0.9,
+    "genesis_base_mean_err": 0.04440997805013584,
+    "genesis_online_adapted": 0.9,
+    "genesis_online_adapted_mean_err": 0.04440997805013584,
+    "accepted": false,
+    "analytic_accepted": false,
+    "search_accepted": false,
+    "acceptance_rule": {
+      "min_success_gain": 0.05,
+      "min_err_gain": 0.02,
+      "max_err_regress": 0.01
+    },
+    "ablation": {
+      "base": {
+        "success": 0.9,
+        "mean_err": 0.04440997805013584
+      },
+      "obs_bias_only": {
+        "success": 0.9,
+        "mean_err": 0.043543507503529276
+      },
+      "space_only": {
+        "success": 0.9,
+        "mean_err": 0.04440997805013584
+      },
+      "analytic": {
+        "success": 0.9,
+        "mean_err": 0.043543507503529276
+      },
+      "online_adapted": {
+        "success": 0.9,
+        "mean_err": 0.04440997805013584
+      }
+    },
+    "source_file": "logs/cross_engine_genesis_online_main_panda.json"
+  }
+}

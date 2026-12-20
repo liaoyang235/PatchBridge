@@ -1,0 +1,179 @@
+{
+  "robots": {
+    "robot_asset_01_xarm7": {
+      "base_mean": 0.0,
+      "base_std": 0.0,
+      "agent_mean": 1.0,
+      "agent_std": 0.0,
+      "per_seed_agent": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "per_seed_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tools": 34,
+      "probes": 24,
+      "tokens": 405131,
+      "all_success_status": true
+    },
+    "robot_asset_02_kinova_gen3": {
+      "base_mean": 0.2833333333333334,
+      "base_std": 0.08498365855987976,
+      "agent_mean": 1.0,
+      "agent_std": 0.0,
+      "per_seed_agent": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "per_seed_base": [
+        0.4,
+        0.2,
+        0.25
+      ],
+      "tools": 26,
+      "probes": 23,
+      "tokens": 279825,
+      "all_success_status": true
+    },
+    "robot_asset_03_kuka_iiwa_14": {
+      "base_mean": 0.0,
+      "base_std": 0.0,
+      "agent_mean": 1.0,
+      "agent_std": 0.0,
+      "per_seed_agent": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "per_seed_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tools": 31,
+      "probes": 23,
+      "tokens": 360867,
+      "all_success_status": true
+    },
+    "robot_asset_04_flexiv_rizon4": {
+      "base_mean": 0.0,
+      "base_std": 0.0,
+      "agent_mean": 0.7666666666666667,
+      "agent_std": 0.08498365855987973,
+      "per_seed_agent": [
+        0.65,
+        0.8,
+        0.85
+      ],
+      "per_seed_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tools": 42,
+      "probes": 20,
+      "tokens": 587848,
+      "all_success_status": true
+    },
+    "robot_asset_05_franka_fr3": {
+      "base_mean": 0.0,
+      "base_std": 0.0,
+      "agent_mean": 0.9,
+      "agent_std": 0.08164965809277258,
+      "per_seed_agent": [
+        0.8,
+        0.9,
+        1.0
+      ],
+      "per_seed_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tools": 46,
+      "probes": 19,
+      "tokens": 659730,
+      "all_success_status": true
+    },
+    "robot_asset_06_unitree_g1": {
+      "base_mean": 0.0,
+      "base_std": 0.0,
+      "agent_mean": 0.9833333333333334,
+      "agent_std": 0.023570226039551608,
+      "per_seed_agent": [
+        0.95,
+        1.0,
+        1.0
+      ],
+      "per_seed_base": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tools": 33,
+      "probes": 24,
+      "tokens": 394906,
+      "all_success_status": true
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 0,
+      "base": 0.06666666666666667,
+      "agent": 0.9,
+      "tools": 67,
+      "probes": 45,
+      "denials": 0,
+      "tokens": 835226,
+      "verify": 170,
+      "fallback": 0
+    },
+    {
+      "seed": 1,
+      "base": 0.03333333333333333,
+      "agent": 0.9499999999999998,
+      "tools": 76,
+      "probes": 44,
+      "denials": 0,
+      "tokens": 999994,
+      "verify": 300,
+      "fallback": 0
+    },
+    {
+      "seed": 2,
+      "base": 0.041666666666666664,
+      "agent": 0.975,
+      "tools": 69,
+      "probes": 44,
+      "denials": 0,
+      "tokens": 853087,
+      "verify": 130,
+      "fallback": 0
+    }
+  ],
+  "overall_base_mean": 0.04722222222222223,
+  "overall_agent_mean": 0.9416666666666668,
+  "total_tools": 212,
+  "total_probes": 133,
+  "total_denials": 0,
+  "tokens_per_seed": [
+    835226,
+    999994,
+    853087
+  ],
+  "tools_per_seed": [
+    67,
+    76,
+    69
+  ],
+  "probes_per_seed": [
+    45,
+    44,
+    44
+  ]
+}

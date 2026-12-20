@@ -1,0 +1,32 @@
+{
+  "main": {
+    "agent_only_no_rl": 0.3272727272727273,
+    "rl_base": 0.41363636363636364,
+    "rl_plus_agent": 0.5409090909090909,
+    "scenarios": 11
+  },
+  "combo": {
+    "agent_only_no_rl": 0.13333333333333333,
+    "rl_base": 0.025000000000000005,
+    "rl_plus_agent": 0.4666666666666666,
+    "scenarios": 6
+  },
+  "objects": {
+    "agent_only_no_rl": 0.35714285714285715,
+    "rl_base": 0.47857142857142854,
+    "rl_plus_agent": 0.5642857142857142,
+    "scenarios": 7
+  },
+  "robots": {
+    "agent_only_no_rl": 0.225,
+    "rl_base": 0.2375,
+    "rl_plus_agent": 0.6875,
+    "scenarios": 4
+  },
+  "robot_assets": {
+    "agent_only_no_rl": 0.6,
+    "rl_base": 0.06666666666666667,
+    "rl_plus_agent": 0.9,
+    "scenarios": 6
+  }
+}

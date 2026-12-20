@@ -1,0 +1,588 @@
+{
+  "engine": "genesis_cpu",
+  "sim_dt": 0.002,
+  "suite": "combo",
+  "scenario": "combo_02_compliant_kp_zero_camera",
+  "robot": "panda",
+  "episodes": 20,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_steps": 150,
+  "agent_policy": "/data1/ly/franka-sim2sim/logs/videos/sim2sim/policies/combo/combo_02_compliant_kp_zero_camera.pt",
+  "agent_policy_source": "best_verify_policy(space_patch)",
+  "agent_meta_source": "logs/cross_engine_combo_agent_combo_02.json",
+  "encoder_offset_correction": [
+    0.02000012814687367,
+    -0.014164957416732106,
+    0.009996689441726995,
+    -0.010494390269056299,
+    0.00480919084129832,
+    -0.005470506939292417,
+    0.004999911234773911
+  ],
+  "success_final_0.05": 0.016666666666666666,
+  "mean_final_err": 0.3910276063832029,
+  "per_seed": [
+    {
+      "seed": 0,
+      "success_final_0.05": 0.0,
+      "mean_final_err": 0.3870740742314849
+    },
+    {
+      "seed": 1,
+      "success_final_0.05": 0.0,
+      "mean_final_err": 0.4292871292019823
+    },
+    {
+      "seed": 2,
+      "success_final_0.05": 0.05,
+      "mean_final_err": 0.3567216157161415
+    }
+  ],
+  "results": [
+    {
+      "seed": 0,
+      "episode": 0,
+      "final_err": 0.6219156350931958,
+      "best_err": 0.4842354669442295,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 1,
+      "final_err": 0.2898760353652346,
+      "best_err": 0.11254203488903843,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 2,
+      "final_err": 0.5318543098830716,
+      "best_err": 0.5081326186222519,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 3,
+      "final_err": 0.33998202485236295,
+      "best_err": 0.07885492252621733,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 4,
+      "final_err": 0.3929001696398469,
+      "best_err": 0.31024133812410143,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 5,
+      "final_err": 0.2844030224518734,
+      "best_err": 0.020152849356777365,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 6,
+      "final_err": 0.3725022854931129,
+      "best_err": 0.2712969133490847,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 7,
+      "final_err": 0.35481864929639084,
+      "best_err": 0.26540878976958404,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 8,
+      "final_err": 0.21400735956085573,
+      "best_err": 0.014655364393982765,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 9,
+      "final_err": 0.23876389014244567,
+      "best_err": 0.0152055797772759,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 10,
+      "final_err": 0.3669897822824646,
+      "best_err": 0.1609086832910174,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 11,
+      "final_err": 0.5184687723552684,
+      "best_err": 0.31928606644992724,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 12,
+      "final_err": 0.49521117622817024,
+      "best_err": 0.38496914162327395,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 13,
+      "final_err": 0.4372345076771779,
+      "best_err": 0.36820777833867446,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 14,
+      "final_err": 0.4067541518368947,
+      "best_err": 0.3992730675321501,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 15,
+      "final_err": 0.4064176801801552,
+      "best_err": 0.3634919154985954,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 16,
+      "final_err": 0.33232789248017586,
+      "best_err": 0.21412332670591722,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 17,
+      "final_err": 0.46928524776643793,
+      "best_err": 0.42597570193126005,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 18,
+      "final_err": 0.25193590763820634,
+      "best_err": 0.18156002545637576,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 0,
+      "episode": 19,
+      "final_err": 0.4158329844063564,
+      "best_err": 0.3240852042802111,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 0,
+      "final_err": 0.4926192476751144,
+      "best_err": 0.3560872356470275,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 1,
+      "final_err": 0.4252040508911191,
+      "best_err": 0.4252040508911191,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 2,
+      "final_err": 0.36709980764346756,
+      "best_err": 0.3357855814368282,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 3,
+      "final_err": 0.41975260283663357,
+      "best_err": 0.02204935999862785,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 4,
+      "final_err": 0.4598357618683805,
+      "best_err": 0.4598357618683805,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 5,
+      "final_err": 0.4307043100701095,
+      "best_err": 0.40427671335043114,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 6,
+      "final_err": 0.4243644725725028,
+      "best_err": 0.35993949692640315,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 7,
+      "final_err": 0.3832367340361684,
+      "best_err": 0.29109391673367047,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 8,
+      "final_err": 0.37250808172564465,
+      "best_err": 0.3665321670389372,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 9,
+      "final_err": 0.521670535112226,
+      "best_err": 0.49432632250351755,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 10,
+      "final_err": 0.4157293434369986,
+      "best_err": 0.4108840113508972,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 11,
+      "final_err": 0.48088861502627134,
+      "best_err": 0.29522130125411966,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 12,
+      "final_err": 0.5771013710652031,
+      "best_err": 0.49458647022724556,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 13,
+      "final_err": 0.3463678728227331,
+      "best_err": 0.2883371627421158,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 14,
+      "final_err": 0.5835086429735676,
+      "best_err": 0.36656694864339745,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 15,
+      "final_err": 0.36101401868082644,
+      "best_err": 0.36101390499859637,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 16,
+      "final_err": 0.3000057986054459,
+      "best_err": 0.02021873628231622,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 17,
+      "final_err": 0.37025331634965836,
+      "best_err": 0.2831294916842219,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 18,
+      "final_err": 0.4785987194969013,
+      "best_err": 0.4785987194969013,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 1,
+      "episode": 19,
+      "final_err": 0.37527928115067266,
+      "best_err": 0.3443177219535834,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 0,
+      "final_err": 0.3405283828002807,
+      "best_err": 0.3383398110345913,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 1,
+      "final_err": 0.2628046158387447,
+      "best_err": 0.19898133256390244,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 2,
+      "final_err": 0.3563508807290811,
+      "best_err": 0.3212295867950843,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 3,
+      "final_err": 0.4481984407999546,
+      "best_err": 0.40357986481103963,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 4,
+      "final_err": 0.42125455998930766,
+      "best_err": 0.3537988984982511,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 5,
+      "final_err": 0.30313727361071346,
+      "best_err": 0.27908856546232014,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 6,
+      "final_err": 0.3342595741828605,
+      "best_err": 0.2927651062591828,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 7,
+      "final_err": 0.41942149172888876,
+      "best_err": 0.28318476844942936,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 8,
+      "final_err": 0.4490446097281392,
+      "best_err": 0.4433543825745288,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 9,
+      "final_err": 0.364138546911294,
+      "best_err": 0.28478591499744804,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 10,
+      "final_err": 0.43983752272202115,
+      "best_err": 0.24808770052269918,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 11,
+      "final_err": 0.426259371836011,
+      "best_err": 0.3961937941989472,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 12,
+      "final_err": 0.3260211398607892,
+      "best_err": 0.26482061656407446,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 13,
+      "final_err": 0.40684288897024545,
+      "best_err": 0.3832223177726466,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 14,
+      "final_err": 0.35922644669706366,
+      "best_err": 0.2742266316672537,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 15,
+      "final_err": 0.01648787046000129,
+      "best_err": 0.01648787046000129,
+      "steps": 150,
+      "done": false,
+      "success": true
+    },
+    {
+      "seed": 2,
+      "episode": 16,
+      "final_err": 0.31758836212798863,
+      "best_err": 0.3019073270726932,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 17,
+      "final_err": 0.2587641951005687,
+      "best_err": 0.23349567706859864,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 18,
+      "final_err": 0.45713081910041586,
+      "best_err": 0.3759522749790639,
+      "steps": 150,
+      "done": false,
+      "success": false
+    },
+    {
+      "seed": 2,
+      "episode": 19,
+      "final_err": 0.4271353211284595,
+      "best_err": 0.373153492668115,
+      "steps": 150,
+      "done": false,
+      "success": false
+    }
+  ],
+  "elapsed_sec": 75.2
+}

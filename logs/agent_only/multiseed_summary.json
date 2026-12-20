@@ -1,0 +1,235 @@
+{
+  "main": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "success": 0.3272727272727273,
+        "scenarios": {
+          "01_space_and_nominal_object": 0.45,
+          "02_light_slippery_new_group": 0.45,
+          "03_heavy_rough_new_group": 0.1,
+          "04_compliant_new_group": 0.45,
+          "05_light_reuse_instance": 0.45,
+          "06_heavy_reuse_instance": 0.0,
+          "07_compliant_confused_visual_reuse": 0.45,
+          "08_novel_group_needs_calibration": 0.35,
+          "09_observation_calibration_realistic": 0.45,
+          "10_space_drift_stale_library": 0.45,
+          "delay_2_steps_limited": 0.0
+        }
+      },
+      {
+        "seed": 1,
+        "success": 0.1409090909090909,
+        "scenarios": {
+          "01_space_and_nominal_object": 0.2,
+          "02_light_slippery_new_group": 0.2,
+          "03_heavy_rough_new_group": 0.0,
+          "04_compliant_new_group": 0.2,
+          "05_light_reuse_instance": 0.2,
+          "06_heavy_reuse_instance": 0.0,
+          "07_compliant_confused_visual_reuse": 0.2,
+          "08_novel_group_needs_calibration": 0.15,
+          "09_observation_calibration_realistic": 0.2,
+          "10_space_drift_stale_library": 0.2,
+          "delay_2_steps_limited": 0.0
+        }
+      },
+      {
+        "seed": 2,
+        "success": 0.44090909090909086,
+        "scenarios": {
+          "01_space_and_nominal_object": 0.6,
+          "02_light_slippery_new_group": 0.55,
+          "03_heavy_rough_new_group": 0.15,
+          "04_compliant_new_group": 0.6,
+          "05_light_reuse_instance": 0.55,
+          "06_heavy_reuse_instance": 0.05,
+          "07_compliant_confused_visual_reuse": 0.6,
+          "08_novel_group_needs_calibration": 0.55,
+          "09_observation_calibration_realistic": 0.6,
+          "10_space_drift_stale_library": 0.6,
+          "delay_2_steps_limited": 0.0
+        }
+      }
+    ],
+    "mean": 0.30303030303030304,
+    "std": 0.12366829652976885,
+    "code_source": "logs/agent_only/generated_policy.py",
+    "episodes_per_scenario": 20
+  },
+  "combo": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "success": 0.13333333333333333,
+        "scenarios": {
+          "combo_01_light_slippery_kp_zero_camera": 0.2,
+          "combo_02_compliant_kp_zero_camera": 0.15,
+          "combo_03_heavy_rough_zero_camera": 0.0,
+          "combo_04_nominal_object_kp_zero_camera": 0.2,
+          "combo_05_light_goal_kp_camera": 0.1,
+          "combo_06_compliant_probe_noise_camera": 0.15
+        }
+      },
+      {
+        "seed": 1,
+        "success": 0.09166666666666667,
+        "scenarios": {
+          "combo_01_light_slippery_kp_zero_camera": 0.05,
+          "combo_02_compliant_kp_zero_camera": 0.15,
+          "combo_03_heavy_rough_zero_camera": 0.0,
+          "combo_04_nominal_object_kp_zero_camera": 0.2,
+          "combo_05_light_goal_kp_camera": 0.1,
+          "combo_06_compliant_probe_noise_camera": 0.05
+        }
+      },
+      {
+        "seed": 2,
+        "success": 0.19999999999999998,
+        "scenarios": {
+          "combo_01_light_slippery_kp_zero_camera": 0.25,
+          "combo_02_compliant_kp_zero_camera": 0.25,
+          "combo_03_heavy_rough_zero_camera": 0.0,
+          "combo_04_nominal_object_kp_zero_camera": 0.3,
+          "combo_05_light_goal_kp_camera": 0.2,
+          "combo_06_compliant_probe_noise_camera": 0.2
+        }
+      }
+    ],
+    "mean": 0.14166666666666666,
+    "std": 0.04461771778946946,
+    "code_source": "logs/agent_only/generated_policy.py",
+    "episodes_per_scenario": 20
+  },
+  "objects": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "success": 0.35714285714285715,
+        "scenarios": {
+          "obj_01_green_cube_nominal": 0.45,
+          "obj_02_large_green_cube": 0.4,
+          "obj_03_small_blue_cube_light_slippery": 0.45,
+          "obj_04_flat_orange_box": 0.15,
+          "obj_05_green_cylinder": 0.45,
+          "obj_06_heavy_red_cube": 0.45,
+          "obj_07_yellow_sphere": 0.15
+        }
+      },
+      {
+        "seed": 1,
+        "success": 0.1357142857142857,
+        "scenarios": {
+          "obj_01_green_cube_nominal": 0.2,
+          "obj_02_large_green_cube": 0.15,
+          "obj_03_small_blue_cube_light_slippery": 0.15,
+          "obj_04_flat_orange_box": 0.05,
+          "obj_05_green_cylinder": 0.2,
+          "obj_06_heavy_red_cube": 0.2,
+          "obj_07_yellow_sphere": 0.0
+        }
+      },
+      {
+        "seed": 2,
+        "success": 0.4785714285714286,
+        "scenarios": {
+          "obj_01_green_cube_nominal": 0.6,
+          "obj_02_large_green_cube": 0.55,
+          "obj_03_small_blue_cube_light_slippery": 0.5,
+          "obj_04_flat_orange_box": 0.3,
+          "obj_05_green_cylinder": 0.55,
+          "obj_06_heavy_red_cube": 0.6,
+          "obj_07_yellow_sphere": 0.25
+        }
+      }
+    ],
+    "mean": 0.3238095238095238,
+    "std": 0.14194151010275124,
+    "code_source": "logs/agent_only/generated_policy.py",
+    "episodes_per_scenario": 20
+  },
+  "robots": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "success": 0.225,
+        "scenarios": {
+          "robot_01_horizontal_table": 0.45,
+          "robot_02_tilted_x45": 0.2,
+          "robot_03_vertical_x90": 0.1,
+          "robot_04_vertical_x-90": 0.15
+        }
+      },
+      {
+        "seed": 1,
+        "success": 0.1625,
+        "scenarios": {
+          "robot_01_horizontal_table": 0.2,
+          "robot_02_tilted_x45": 0.15,
+          "robot_03_vertical_x90": 0.15,
+          "robot_04_vertical_x-90": 0.15
+        }
+      },
+      {
+        "seed": 2,
+        "success": 0.4375,
+        "scenarios": {
+          "robot_01_horizontal_table": 0.6,
+          "robot_02_tilted_x45": 0.45,
+          "robot_03_vertical_x90": 0.35,
+          "robot_04_vertical_x-90": 0.35
+        }
+      }
+    ],
+    "mean": 0.27499999999999997,
+    "std": 0.11770372409854611,
+    "code_source": "logs/agent_only/generated_policy.py",
+    "episodes_per_scenario": 20
+  },
+  "robot_assets": {
+    "per_seed": [
+      {
+        "seed": 0,
+        "success": 0.6,
+        "scenarios": {
+          "robot_asset_01_xarm7": 0.6,
+          "robot_asset_02_kinova_gen3": 0.9,
+          "robot_asset_03_kuka_iiwa_14": 0.95,
+          "robot_asset_04_flexiv_rizon4": 0.0,
+          "robot_asset_05_franka_fr3": 0.85,
+          "robot_asset_06_unitree_g1": 0.3
+        }
+      },
+      {
+        "seed": 1,
+        "success": 0.5333333333333333,
+        "scenarios": {
+          "robot_asset_01_xarm7": 0.5,
+          "robot_asset_02_kinova_gen3": 0.85,
+          "robot_asset_03_kuka_iiwa_14": 0.9,
+          "robot_asset_04_flexiv_rizon4": 0.0,
+          "robot_asset_05_franka_fr3": 0.85,
+          "robot_asset_06_unitree_g1": 0.1
+        }
+      },
+      {
+        "seed": 2,
+        "success": 0.5750000000000001,
+        "scenarios": {
+          "robot_asset_01_xarm7": 0.6,
+          "robot_asset_02_kinova_gen3": 0.9,
+          "robot_asset_03_kuka_iiwa_14": 0.9,
+          "robot_asset_04_flexiv_rizon4": 0.0,
+          "robot_asset_05_franka_fr3": 0.85,
+          "robot_asset_06_unitree_g1": 0.2
+        }
+      }
+    ],
+    "mean": 0.5694444444444445,
+    "std": 0.027498597046143512,
+    "code_source": "logs/agent_only/generated_policy.py",
+    "episodes_per_scenario": 20
+  },
+  "suite_mean": 0.3225901875901876
+}

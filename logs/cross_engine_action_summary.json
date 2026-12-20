@@ -1,0 +1,432 @@
+{
+  "notes": "Action-layer candidates evaluated on canonical online policy; search->confirm strict->official 60 episodes.",
+  "means": {
+    "all": {
+      "n": 13,
+      "canonical_success": 0.5166666666666667,
+      "action_success": 0.5166666666666667,
+      "delta": 0.0,
+      "canonical_mean_err": 0.21858371850160996,
+      "action_mean_err": 0.2124878799837974
+    },
+    "combo": {
+      "n": 6,
+      "canonical_success": 0.4527777777777778,
+      "action_success": 0.4527777777777778,
+      "delta": 0.0,
+      "canonical_mean_err": 0.22716619651244754,
+      "action_mean_err": 0.22569985695649797
+    },
+    "objects": {
+      "n": 7,
+      "canonical_success": 0.5714285714285714,
+      "action_success": 0.5714285714285714,
+      "delta": 0.0,
+      "canonical_mean_err": 0.2112273087780349,
+      "action_mean_err": 0.20116332829291114
+    }
+  },
+  "rows": {
+    "combo_01_light_slippery_kp_zero_camera": {
+      "suite": "combo",
+      "canonical_success": 0.8666666666666667,
+      "action_success": 0.8666666666666667,
+      "delta": 0.0,
+      "canonical_mean_err": 0.07441719044813372,
+      "action_mean_err": 0.07441719044813372,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "close_hold_10",
+          "config": {
+            "close_hold_steps": 10,
+            "close_hold_action": -0.2,
+            "release_dist": 0.12
+          },
+          "confirm_success": 0.9333333333333333,
+          "confirm_mean_err": 0.05598510832156377,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": -0.016666666666666607,
+            "err_gain": -0.0203366358000912,
+            "net_success_wins": -1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        },
+        {
+          "name": "close_hold_20",
+          "config": {
+            "close_hold_steps": 20,
+            "close_hold_action": -0.2,
+            "release_dist": 0.12
+          },
+          "confirm_success": 0.9333333333333333,
+          "confirm_mean_err": 0.055094792202706425,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": -0.016666666666666607,
+            "err_gain": -0.019446319681233858,
+            "net_success_wins": -1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_combo_combo_01.json"
+    },
+    "combo_02_compliant_kp_zero_camera": {
+      "suite": "combo",
+      "canonical_success": 0.06666666666666667,
+      "action_success": 0.06666666666666667,
+      "delta": 0.0,
+      "canonical_mean_err": 0.3917053753784155,
+      "action_mean_err": 0.3917053753784155,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "release_gate_d08",
+          "config": {
+            "release_gate": true,
+            "release_dist": 0.08
+          },
+          "confirm_success": 0.03333333333333333,
+          "confirm_mean_err": 0.35793534914503494,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.0,
+            "err_gain": -0.0023362418510852745,
+            "net_success_wins": 0,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        },
+        {
+          "name": "release_gate_d12",
+          "config": {
+            "release_gate": true,
+            "release_dist": 0.12
+          },
+          "confirm_success": 0.03333333333333333,
+          "confirm_mean_err": 0.35793534914503494,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.0,
+            "err_gain": -0.0023362418510852745,
+            "net_success_wins": 0,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_combo_combo_02.json"
+    },
+    "combo_03_heavy_rough_zero_camera": {
+      "suite": "combo",
+      "canonical_success": 0.016666666666666666,
+      "action_success": 0.016666666666666666,
+      "delta": 0.0,
+      "canonical_mean_err": 0.3767374773744976,
+      "action_mean_err": 0.3767374773744976,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "close_hold_10",
+          "config": {
+            "close_hold_steps": 10,
+            "close_hold_action": -0.2,
+            "release_dist": 0.12
+          },
+          "confirm_success": 0.06666666666666667,
+          "confirm_mean_err": 0.3481275936562848,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.016666666666666663,
+            "err_gain": 0.0015675734120426665,
+            "net_success_wins": 1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        },
+        {
+          "name": "close_hold_20",
+          "config": {
+            "close_hold_steps": 20,
+            "close_hold_action": -0.2,
+            "release_dist": 0.12
+          },
+          "confirm_success": 0.06666666666666667,
+          "confirm_mean_err": 0.3400996038564856,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.016666666666666663,
+            "err_gain": 0.009595563211841907,
+            "net_success_wins": 1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_combo_combo_03.json"
+    },
+    "combo_04_nominal_object_kp_zero_camera": {
+      "suite": "combo",
+      "canonical_success": 0.85,
+      "action_success": 0.85,
+      "delta": 0.0,
+      "canonical_mean_err": 0.06567651455551379,
+      "action_mean_err": 0.06567651455551379,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [],
+      "source_file": "logs/cross_engine_action_combo_combo_04.json"
+    },
+    "combo_05_light_goal_kp_camera": {
+      "suite": "combo",
+      "canonical_success": 0.9,
+      "action_success": 0.9,
+      "delta": 0.0,
+      "canonical_mean_err": 0.06152900552829079,
+      "action_mean_err": 0.052730968192593236,
+      "selected_action": "ema_grip_0.6",
+      "selected_config": {
+        "ema_grip": 0.6
+      },
+      "confirm_trials": [
+        {
+          "name": "ema_grip_0.6",
+          "config": {
+            "ema_grip": 0.6
+          },
+          "confirm_success": 0.95,
+          "confirm_mean_err": 0.04492879356361468,
+          "accept_detail": {
+            "reason": "success_gain",
+            "success_gain": 0.06666666666666665,
+            "err_gain": 0.017255205811237746,
+            "net_success_wins": 4,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": true
+        }
+      ],
+      "source_file": "logs/cross_engine_action_combo_combo_05.json"
+    },
+    "combo_06_compliant_probe_noise_camera": {
+      "suite": "combo",
+      "canonical_success": 0.016666666666666666,
+      "action_success": 0.016666666666666666,
+      "delta": 0.0,
+      "canonical_mean_err": 0.39293161578983393,
+      "action_mean_err": 0.39293161578983393,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [],
+      "source_file": "logs/cross_engine_action_combo_combo_06.json"
+    },
+    "obj_01_green_cube_nominal": {
+      "suite": "objects",
+      "canonical_success": 0.9333333333333333,
+      "action_success": 0.9333333333333333,
+      "delta": 0.0,
+      "canonical_mean_err": 0.03226568255887564,
+      "action_mean_err": 0.03226568255887564,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [],
+      "source_file": "logs/cross_engine_action_objects_obj_01.json"
+    },
+    "obj_02_large_green_cube": {
+      "suite": "objects",
+      "canonical_success": 0.7666666666666667,
+      "action_success": 0.7666666666666667,
+      "delta": 0.0,
+      "canonical_mean_err": 0.06422314329541814,
+      "action_mean_err": 0.06422314329541814,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [],
+      "source_file": "logs/cross_engine_action_objects_obj_02.json"
+    },
+    "obj_03_small_blue_cube_light_slippery": {
+      "suite": "objects",
+      "canonical_success": 0.7333333333333333,
+      "action_success": 0.7333333333333333,
+      "delta": 0.0,
+      "canonical_mean_err": 0.0929401921192911,
+      "action_mean_err": 0.0929401921192911,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "ema_grip_0.6",
+          "config": {
+            "ema_grip": 0.6
+          },
+          "confirm_success": 0.8,
+          "confirm_mean_err": 0.08092839051135176,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.0,
+            "err_gain": 0.010138716963221009,
+            "net_success_wins": 0,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        },
+        {
+          "name": "ema_all_0.7",
+          "config": {
+            "ema_arm": 0.7,
+            "ema_grip": 0.7
+          },
+          "confirm_success": 0.75,
+          "confirm_mean_err": 0.0670322403842844,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": -0.050000000000000044,
+            "err_gain": 0.02403486709028836,
+            "net_success_wins": -3,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_objects_obj_03.json"
+    },
+    "obj_04_flat_orange_box": {
+      "suite": "objects",
+      "canonical_success": 0.016666666666666666,
+      "action_success": 0.016666666666666666,
+      "delta": 0.0,
+      "canonical_mean_err": 0.32589942343386963,
+      "action_mean_err": 0.32589942343386963,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "ema_all_0.7",
+          "config": {
+            "ema_arm": 0.7,
+            "ema_grip": 0.7
+          },
+          "confirm_success": 0.016666666666666666,
+          "confirm_mean_err": 0.25545315122792583,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.0,
+            "err_gain": 0.06923324881077286,
+            "net_success_wins": 0,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        },
+        {
+          "name": "ema_arm_0.6",
+          "config": {
+            "ema_arm": 0.6
+          },
+          "confirm_success": 0.0,
+          "confirm_mean_err": 0.28945274929242587,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": -0.016666666666666666,
+            "err_gain": 0.03523365074627283,
+            "net_success_wins": -1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_objects_obj_04.json"
+    },
+    "obj_05_green_cylinder": {
+      "suite": "objects",
+      "canonical_success": 0.7333333333333333,
+      "action_success": 0.7333333333333333,
+      "delta": 0.0,
+      "canonical_mean_err": 0.10710452247206341,
+      "action_mean_err": 0.10710452247206341,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [],
+      "source_file": "logs/cross_engine_action_objects_obj_05.json"
+    },
+    "obj_06_heavy_red_cube": {
+      "suite": "objects",
+      "canonical_success": 0.8166666666666667,
+      "action_success": 0.8166666666666667,
+      "delta": 0.0,
+      "canonical_mean_err": 0.0692814333937388,
+      "action_mean_err": 0.0692814333937388,
+      "selected_action": "none",
+      "selected_config": {},
+      "confirm_trials": [
+        {
+          "name": "ema_grip_0.6",
+          "config": {
+            "ema_grip": 0.6
+          },
+          "confirm_success": 0.8166666666666667,
+          "confirm_mean_err": 0.07294427817826785,
+          "accept_detail": {
+            "reason": "insufficient_gain",
+            "success_gain": 0.016666666666666607,
+            "err_gain": -0.00023343853413253235,
+            "net_success_wins": 1,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": false
+        }
+      ],
+      "source_file": "logs/cross_engine_action_objects_obj_06.json"
+    },
+    "obj_07_yellow_sphere": {
+      "suite": "objects",
+      "canonical_success": 0.0,
+      "action_success": 0.0,
+      "delta": 0.0,
+      "canonical_mean_err": 0.7868767641729875,
+      "action_mean_err": 0.7164289007771215,
+      "selected_action": "ema_arm_0.6",
+      "selected_config": {
+        "ema_arm": 0.6
+      },
+      "confirm_trials": [
+        {
+          "name": "ema_arm_0.6",
+          "config": {
+            "ema_arm": 0.6
+          },
+          "confirm_success": 0.05,
+          "confirm_mean_err": 0.6224011873247207,
+          "accept_detail": {
+            "reason": "success_gain",
+            "success_gain": 0.05,
+            "err_gain": 0.12704670742881974,
+            "net_success_wins": 3,
+            "required_wins": 3,
+            "confirm_episodes": 60
+          },
+          "accepted": true
+        }
+      ],
+      "source_file": "logs/cross_engine_action_objects_obj_07.json"
+    }
+  }
+}

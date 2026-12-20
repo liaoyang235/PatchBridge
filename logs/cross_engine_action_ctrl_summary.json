@@ -1,0 +1,827 @@
+{
+  "means": {
+    "group_objects": {
+      "n": 13,
+      "canonical": 0.5166666666666667,
+      "action": 0.5269230769230769,
+      "delta": 0.01025641025641022
+    },
+    "robot_assets": {
+      "n": 6,
+      "canonical": 0.9500000000000001,
+      "action": 0.9500000000000001,
+      "delta": 0.0
+    },
+    "matrix": {
+      "n": 16,
+      "canonical": 0.9270833333333334,
+      "action": 0.928125,
+      "delta": 0.0010416666666666075
+    }
+  },
+  "rows": {
+    "group_objects": {
+      "combo_01_light_slippery_kp_zero_camera": {
+        "suite": "combo",
+        "canonical": 0.8666666666666667,
+        "action": 0.8666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.07441719044813372,
+        "action_err": 0.07441719044813372
+      },
+      "combo_02_compliant_kp_zero_camera": {
+        "suite": "combo",
+        "canonical": 0.06666666666666667,
+        "action": 0.05,
+        "delta": -0.016666666666666663,
+        "selected": "slip_pause_5",
+        "selected_config": {
+          "slip_pause_steps": 5,
+          "slip_threshold": 0.002,
+          "release_dist": 0.12
+        },
+        "confirm_trials": [
+          {
+            "name": "slip_pause_5",
+            "config": {
+              "slip_pause_steps": 5,
+              "slip_threshold": 0.002,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.08333333333333333,
+            "confirm_mean_err": 0.33624092789931886,
+            "accept_detail": {
+              "reason": "success_gain",
+              "success_gain": 0.049999999999999996,
+              "err_gain": 0.019358179394630803,
+              "net_success_wins": 3,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": true
+          }
+        ],
+        "canonical_err": 0.3917053753784155,
+        "action_err": 0.37306079244381374
+      },
+      "combo_03_heavy_rough_zero_camera": {
+        "suite": "combo",
+        "canonical": 0.016666666666666666,
+        "action": 0.2,
+        "delta": 0.18333333333333335,
+        "selected": "hold_scale_0.5",
+        "selected_config": {
+          "hold_arm_scale": 0.5,
+          "release_dist": 0.12
+        },
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.25,
+            "confirm_mean_err": 0.2755262145857768,
+            "accept_detail": {
+              "reason": "success_gain",
+              "success_gain": 0.2,
+              "err_gain": 0.07416895248255068,
+              "net_success_wins": 12,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": true
+          }
+        ],
+        "canonical_err": 0.3767374773744976,
+        "action_err": 0.3083398056279058
+      },
+      "combo_04_nominal_object_kp_zero_camera": {
+        "suite": "combo",
+        "canonical": 0.85,
+        "action": 0.85,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [
+          {
+            "name": "slip_pause_5",
+            "config": {
+              "slip_pause_steps": 5,
+              "slip_threshold": 0.002,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.8166666666666667,
+            "confirm_mean_err": 0.06703800006818274,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.06666666666666665,
+              "err_gain": -0.016367501907324215,
+              "net_success_wins": -4,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ],
+        "canonical_err": 0.06567651455551379,
+        "action_err": 0.06567651455551379
+      },
+      "combo_05_light_goal_kp_camera": {
+        "suite": "combo",
+        "canonical": 0.9,
+        "action": 0.9,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.06152900552829079,
+        "action_err": 0.06152900552829079
+      },
+      "combo_06_compliant_probe_noise_camera": {
+        "suite": "combo",
+        "canonical": 0.016666666666666666,
+        "action": 0.016666666666666666,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.39293161578983393,
+        "action_err": 0.39293161578983393
+      },
+      "obj_01_green_cube_nominal": {
+        "suite": "objects",
+        "canonical": 0.9333333333333333,
+        "action": 0.9333333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.03226568255887564,
+        "action_err": 0.03226568255887564
+      },
+      "obj_02_large_green_cube": {
+        "suite": "objects",
+        "canonical": 0.7666666666666667,
+        "action": 0.7666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.06422314329541814,
+        "action_err": 0.06422314329541814
+      },
+      "obj_03_small_blue_cube_light_slippery": {
+        "suite": "objects",
+        "canonical": 0.7333333333333333,
+        "action": 0.7666666666666667,
+        "delta": 0.03333333333333344,
+        "selected": "hold_scale_0.7",
+        "selected_config": {
+          "hold_arm_scale": 0.7,
+          "release_dist": 0.12
+        },
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.85,
+            "confirm_mean_err": 0.06142281306110881,
+            "accept_detail": {
+              "reason": "success_gain",
+              "success_gain": 0.04999999999999993,
+              "err_gain": 0.029644294413463952,
+              "net_success_wins": 3,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": true
+          }
+        ],
+        "canonical_err": 0.0929401921192911,
+        "action_err": 0.08078968860494899
+      },
+      "obj_04_flat_orange_box": {
+        "suite": "objects",
+        "canonical": 0.016666666666666666,
+        "action": 0.016666666666666666,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [
+          {
+            "name": "slip_pause_5",
+            "config": {
+              "slip_pause_steps": 5,
+              "slip_threshold": 0.002,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.0,
+            "confirm_mean_err": 0.33466114764970406,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.016666666666666666,
+              "err_gain": -0.009974747611005363,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          },
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.0,
+            "confirm_mean_err": 0.3165449018431628,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.016666666666666666,
+              "err_gain": 0.00814149819553589,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ],
+        "canonical_err": 0.32589942343386963,
+        "action_err": 0.32589942343386963
+      },
+      "obj_05_green_cylinder": {
+        "suite": "objects",
+        "canonical": 0.7333333333333333,
+        "action": 0.7333333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [],
+        "canonical_err": 0.10710452247206341,
+        "action_err": 0.10710452247206341
+      },
+      "obj_06_heavy_red_cube": {
+        "suite": "objects",
+        "canonical": 0.8166666666666667,
+        "action": 0.75,
+        "delta": -0.06666666666666665,
+        "selected": "gate_d08_scale0.6",
+        "selected_config": {
+          "release_gate": true,
+          "release_dist": 0.08,
+          "hold_arm_scale": 0.6
+        },
+        "confirm_trials": [
+          {
+            "name": "gate_d08_scale0.6",
+            "config": {
+              "release_gate": true,
+              "release_dist": 0.08,
+              "hold_arm_scale": 0.6
+            },
+            "confirm_success": 0.85,
+            "confirm_mean_err": 0.05831641176545442,
+            "accept_detail": {
+              "reason": "success_gain",
+              "success_gain": 0.04999999999999993,
+              "err_gain": 0.014394427878680893,
+              "net_success_wins": 3,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": true
+          }
+        ],
+        "canonical_err": 0.0692814333937388,
+        "action_err": 0.07953118777336961
+      },
+      "obj_07_yellow_sphere": {
+        "suite": "objects",
+        "canonical": 0.0,
+        "action": 0.0,
+        "delta": 0.0,
+        "selected": "none",
+        "selected_config": {},
+        "confirm_trials": [
+          {
+            "name": "slip_pause_5",
+            "config": {
+              "slip_pause_steps": 5,
+              "slip_threshold": 0.002,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.016666666666666666,
+            "confirm_mean_err": 0.4109985166370708,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.016666666666666666,
+              "err_gain": 0.33844937811646963,
+              "net_success_wins": 1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          },
+          {
+            "name": "gate_d08_scale0.6",
+            "config": {
+              "release_gate": true,
+              "release_dist": 0.08,
+              "hold_arm_scale": 0.6
+            },
+            "confirm_success": 0.016666666666666666,
+            "confirm_mean_err": 0.6385553033082151,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.016666666666666666,
+              "err_gain": 0.11089259144532537,
+              "net_success_wins": 1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ],
+        "canonical_err": 0.7868767641729875,
+        "action_err": 0.7868767641729875
+      }
+    },
+    "robot_assets": {
+      "xarm7": {
+        "canonical": 0.9666666666666667,
+        "action": 0.9666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "kinova_gen3": {
+        "canonical": 1.0,
+        "action": 1.0,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 1.0,
+            "confirm_mean_err": 0.0028794902012132142,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.0,
+              "err_gain": 0.0003443368163540358,
+              "net_success_wins": 0,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "kuka_iiwa_14": {
+        "canonical": 0.9333333333333333,
+        "action": 0.9333333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9666666666666667,
+            "confirm_mean_err": 0.030948050646202024,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.01666666666666672,
+              "err_gain": 0.008859917485357516,
+              "net_success_wins": 1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "flexiv_rizon4": {
+        "canonical": 0.8666666666666667,
+        "action": 0.8666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "franka_fr3": {
+        "canonical": 0.9833333333333333,
+        "action": 0.9833333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "unitree_g1": {
+        "canonical": 0.95,
+        "action": 0.95,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9166666666666666,
+            "confirm_mean_err": 0.03496384977251411,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.033333333333333326,
+              "err_gain": -0.004710504634428705,
+              "net_success_wins": -2,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          },
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9833333333333333,
+            "confirm_mean_err": 0.02663896678998674,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.033333333333333326,
+              "err_gain": 0.0036143783480986694,
+              "net_success_wins": 2,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      }
+    },
+    "matrix": {
+      "xarm7__combo_01": {
+        "robot": "xarm7",
+        "short": "combo_01",
+        "suite": "combo",
+        "canonical": 1.0,
+        "action": 1.0,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "xarm7__combo_03": {
+        "robot": "xarm7",
+        "short": "combo_03",
+        "suite": "combo",
+        "canonical": 0.9666666666666667,
+        "action": 0.9666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "xarm7__obj_02": {
+        "robot": "xarm7",
+        "short": "obj_02",
+        "suite": "objects",
+        "canonical": 0.9833333333333333,
+        "action": 0.9833333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "xarm7__obj_06": {
+        "robot": "xarm7",
+        "short": "obj_06",
+        "suite": "objects",
+        "canonical": 0.9833333333333333,
+        "action": 0.9833333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "kuka_iiwa_14__combo_01": {
+        "robot": "kuka_iiwa_14",
+        "short": "combo_01",
+        "suite": "combo",
+        "canonical": 0.6666666666666666,
+        "action": 0.6833333333333333,
+        "delta": 0.01666666666666672,
+        "selected": "hold_scale_0.5",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.75,
+            "confirm_mean_err": 0.09528354329358488,
+            "accept_detail": {
+              "reason": "success_gain",
+              "success_gain": 0.08333333333333337,
+              "err_gain": 0.024412730159470666,
+              "net_success_wins": 5,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": true
+          }
+        ]
+      },
+      "kuka_iiwa_14__combo_03": {
+        "robot": "kuka_iiwa_14",
+        "short": "combo_03",
+        "suite": "combo",
+        "canonical": 0.7333333333333333,
+        "action": 0.7333333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.7333333333333333,
+            "confirm_mean_err": 0.08451932968627918,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.01666666666666672,
+              "err_gain": 0.003278971902479791,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "kuka_iiwa_14__obj_02": {
+        "robot": "kuka_iiwa_14",
+        "short": "obj_02",
+        "suite": "objects",
+        "canonical": 0.9333333333333333,
+        "action": 0.9333333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "kuka_iiwa_14__obj_06": {
+        "robot": "kuka_iiwa_14",
+        "short": "obj_06",
+        "suite": "objects",
+        "canonical": 0.9666666666666667,
+        "action": 0.9666666666666667,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "kinova_gen3__combo_01": {
+        "robot": "kinova_gen3",
+        "short": "combo_01",
+        "suite": "combo",
+        "canonical": 0.8333333333333334,
+        "action": 0.8333333333333334,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "kinova_gen3__combo_03": {
+        "robot": "kinova_gen3",
+        "short": "combo_03",
+        "suite": "combo",
+        "canonical": 1.0,
+        "action": 1.0,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 1.0,
+            "confirm_mean_err": 0.0029623889935659203,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.0,
+              "err_gain": 0.0005793868123722501,
+              "net_success_wins": 0,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          },
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 1.0,
+            "confirm_mean_err": 0.003103714381003811,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.0,
+              "err_gain": 0.0004380614249343594,
+              "net_success_wins": 0,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "kinova_gen3__obj_02": {
+        "robot": "kinova_gen3",
+        "short": "obj_02",
+        "suite": "objects",
+        "canonical": 1.0,
+        "action": 1.0,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9833333333333333,
+            "confirm_mean_err": 0.007960473552449688,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.01666666666666672,
+              "err_gain": -0.0009878973417655652,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "kinova_gen3__obj_06": {
+        "robot": "kinova_gen3",
+        "short": "obj_06",
+        "suite": "objects",
+        "canonical": 1.0,
+        "action": 1.0,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": []
+      },
+      "unitree_g1__combo_01": {
+        "robot": "unitree_g1",
+        "short": "combo_01",
+        "suite": "combo",
+        "canonical": 0.85,
+        "action": 0.85,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9333333333333333,
+            "confirm_mean_err": 0.03969967602096574,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.033333333333333326,
+              "err_gain": -0.0065226541706289096,
+              "net_success_wins": -2,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          },
+          {
+            "name": "hold_scale_0.5",
+            "config": {
+              "hold_arm_scale": 0.5,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.95,
+            "confirm_mean_err": 0.0342986297892646,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.01666666666666672,
+              "err_gain": -0.0011216079389277725,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "unitree_g1__combo_03": {
+        "robot": "unitree_g1",
+        "short": "combo_03",
+        "suite": "combo",
+        "canonical": 0.95,
+        "action": 0.95,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9833333333333333,
+            "confirm_mean_err": 0.02319764052227845,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": -0.01666666666666672,
+              "err_gain": 0.004776646224193083,
+              "net_success_wins": -1,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "unitree_g1__obj_02": {
+        "robot": "unitree_g1",
+        "short": "obj_02",
+        "suite": "objects",
+        "canonical": 0.9833333333333333,
+        "action": 0.9833333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9833333333333333,
+            "confirm_mean_err": 0.023858795386774136,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.033333333333333326,
+              "err_gain": 0.004924308511186332,
+              "net_success_wins": 2,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      },
+      "unitree_g1__obj_06": {
+        "robot": "unitree_g1",
+        "short": "obj_06",
+        "suite": "objects",
+        "canonical": 0.9833333333333333,
+        "action": 0.9833333333333333,
+        "delta": 0.0,
+        "selected": "none",
+        "confirm_trials": [
+          {
+            "name": "hold_scale_0.7",
+            "config": {
+              "hold_arm_scale": 0.7,
+              "release_dist": 0.12
+            },
+            "confirm_success": 0.9833333333333333,
+            "confirm_mean_err": 0.01905600256533981,
+            "accept_detail": {
+              "reason": "insufficient_gain",
+              "success_gain": 0.0,
+              "err_gain": 0.0045182934660188655,
+              "net_success_wins": 0,
+              "required_wins": 3,
+              "confirm_episodes": 60
+            },
+            "accepted": false
+          }
+        ]
+      }
+    }
+  }
+}

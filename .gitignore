@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+.DS_Store
+MUJOCO_LOG.TXT
+
+# Internal plans, work logs and generated artifacts are intentionally not published
+docs/
+Agent校准与权重补丁库-方案设计-2026-12-14.md
+Franka-机械臂-Sim2Sim调研-2026-12-14.md
+third_party/mujoco_menagerie/_flattened/
+
+# Selected release artifacts under logs; raw run/work logs stay local
+logs/*
+!logs/*summary*.json
+!logs/cross_engine_stats*.json
+!logs/hard_scenario_feasibility.json
+!logs/cross_engine_combo_online_combo_*.json
+!logs/cross_engine_objects_online_obj_*.json
+!logs/cross_engine_genesis_online_robot_assets_*.json
+!logs/cross_engine_genesis_online_main_panda.json
+!logs/cross_engine_transfer60_*.json
+!logs/cross_engine_matrix_*.json
+!logs/exported_policy/
+!logs/exported_policy/**
+!logs/cross_engine_online_policies/
+!logs/cross_engine_online_policies/**
+!logs/videos/
+!logs/videos/**
+!logs/agent_only/
+logs/agent_only/*
+!logs/agent_only/summary.json
+!logs/agent_only/multiseed_summary.json
+!logs/agent_only/generated_policy.py
+!logs/agent_only/generated_policy_v2.py

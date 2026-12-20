@@ -1,0 +1,365 @@
+{
+  "engine": "genesis_cpu",
+  "sim_dt": 0.002,
+  "comparison": "shifted robot_assets scenarios + Panda main01 nominal",
+  "source_script": "src/cross_engine_genesis_agent.py",
+  "robots": {
+    "xarm7": {
+      "scenario": "robot_asset_01_xarm7",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.0,
+      "genesis_base_shifted_mean_err": 0.3222696475270051,
+      "genesis_agent_shifted": 0.9833333333333333,
+      "genesis_agent_shifted_mean_err": 0.012150448780975175,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3052967868756449
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3434016400632939
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3181105156420764
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.008268047283146064
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.007638316174020492
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.020544982885758973
+        }
+      ],
+      "mujoco_base_shifted": 0.0,
+      "mujoco_agent_shifted": 1.0,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_xarm7.json"
+    },
+    "kinova_gen3": {
+      "scenario": "robot_asset_02_kinova_gen3",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.48333333333333334,
+      "genesis_base_shifted_mean_err": 0.15201298441697564,
+      "genesis_agent_shifted": 1.0,
+      "genesis_agent_shifted_mean_err": 0.007937376621154197,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.5,
+          "mean_final_err": 0.14390850121335552
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.45,
+          "mean_final_err": 0.1709544546576905
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.5,
+          "mean_final_err": 0.14117599737988099
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.007134682772472187
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.009410044171779966
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.007267402919210436
+        }
+      ],
+      "mujoco_base_shifted": 0.2833333333333334,
+      "mujoco_agent_shifted": 1.0,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_kinova_gen3.json"
+    },
+    "kuka_iiwa_14": {
+      "scenario": "robot_asset_03_kuka_iiwa_14",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.016666666666666666,
+      "genesis_base_shifted_mean_err": 0.31358787853470665,
+      "genesis_agent_shifted": 0.6166666666666667,
+      "genesis_agent_shifted_mean_err": 0.1355506174412909,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.05,
+          "mean_final_err": 0.30372110815062403
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.31653552954619457
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3205069979073015
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.65,
+          "mean_final_err": 0.13418496990717355
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.55,
+          "mean_final_err": 0.15679503654400273
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.65,
+          "mean_final_err": 0.11567184587269652
+        }
+      ],
+      "mujoco_base_shifted": 0.0,
+      "mujoco_agent_shifted": 1.0,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_kuka_iiwa_14.json"
+    },
+    "flexiv_rizon4": {
+      "scenario": "robot_asset_04_flexiv_rizon4",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.0,
+      "genesis_base_shifted_mean_err": 0.3412443060290694,
+      "genesis_agent_shifted": 0.9666666666666667,
+      "genesis_agent_shifted_mean_err": 0.04173013182174672,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.31671093667676065
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.33801291557024626
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3690090658402013
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.05618867104192452
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.03302040690045295
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.03598131752286273
+        }
+      ],
+      "mujoco_base_shifted": 0.0,
+      "mujoco_agent_shifted": 0.7666666666666667,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_flexiv_rizon4.json"
+    },
+    "franka_fr3": {
+      "scenario": "robot_asset_05_franka_fr3",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.0,
+      "genesis_base_shifted_mean_err": 0.34005223668850093,
+      "genesis_agent_shifted": 0.9833333333333333,
+      "genesis_agent_shifted_mean_err": 0.023857522916966134,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.35226793169996184
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.34042660999760443
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.0,
+          "mean_final_err": 0.3274621683679366
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.037180566929181084
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.017742526459926515
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.01664947536179081
+        }
+      ],
+      "mujoco_base_shifted": 0.0,
+      "mujoco_agent_shifted": 0.9,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_franka_fr3.json"
+    },
+    "unitree_g1": {
+      "scenario": "robot_asset_06_unitree_g1",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_shifted": 0.13333333333333333,
+      "genesis_base_shifted_mean_err": 0.1905076952796694,
+      "genesis_agent_shifted": 1.0,
+      "genesis_agent_shifted_mean_err": 0.026437940718004628,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.1,
+          "mean_final_err": 0.19277444817045172
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.2,
+          "mean_final_err": 0.17711944484500938
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.1,
+          "mean_final_err": 0.20162919282354713
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.02500276649564423
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.026824167444400165
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 1.0,
+          "mean_final_err": 0.02748688821396948
+        }
+      ],
+      "mujoco_base_shifted": 0.0,
+      "mujoco_agent_shifted": 0.9833333333333334,
+      "source_file": "logs/cross_engine_genesis_agent_robot_assets_unitree_g1.json"
+    },
+    "panda_main01_nominal": {
+      "suite": "main",
+      "scenario": "01_space_and_nominal_object",
+      "episodes_per_seed": 20,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "genesis_base_nominal": 0.9,
+      "genesis_base_nominal_mean_err": 0.04440997805013584,
+      "genesis_agent_nominal": 0.9166666666666666,
+      "genesis_agent_nominal_mean_err": 0.0407699813659006,
+      "genesis_base_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.85,
+          "mean_final_err": 0.05534835176761223
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.9,
+          "mean_final_err": 0.0453651423818095
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.03251644000098587
+        }
+      ],
+      "genesis_agent_per_seed": [
+        {
+          "seed": 0,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.02380036670460161
+        },
+        {
+          "seed": 1,
+          "success_final_0.05": 0.95,
+          "mean_final_err": 0.03917985251272414
+        },
+        {
+          "seed": 2,
+          "success_final_0.05": 0.85,
+          "mean_final_err": 0.05932972488037604
+        }
+      ],
+      "mujoco_base_0.05": 1.0,
+      "mujoco_agent_0.05": 0.95,
+      "source_file": "logs/cross_engine_genesis_agent_main_panda.json"
+    }
+  },
+  "robot_assets_mean": {
+    "genesis_base_shifted": 0.10555555555555556,
+    "genesis_agent_shifted": 0.9249999999999999,
+    "mujoco_base_shifted": 0.04722222222222223,
+    "mujoco_agent_shifted": 0.9416666666666668
+  }
+}

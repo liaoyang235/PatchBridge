@@ -1,0 +1,744 @@
+{
+  "notes": "theta_group-conditioned adaptive group candidates; group probes + strict confirm; 60-episode holdout applied to 13 combo/object runs; matrix adaptive group only.",
+  "group_objects": {
+    "means": {
+      "all": {
+        "n": 13,
+        "base": 0.26153846153846155,
+        "transfer": 0.5064102564102565,
+        "canonical_online": 0.5166666666666667,
+        "adaptive_online": 0.5141025641025642,
+        "delta_vs_canonical_online": -0.002564102564102555
+      },
+      "combo": {
+        "n": 6,
+        "base": 0.013888888888888888,
+        "transfer": 0.4527777777777778,
+        "canonical_online": 0.4527777777777778,
+        "adaptive_online": 0.44999999999999996,
+        "delta_vs_canonical_online": -0.0027777777777778234
+      },
+      "objects": {
+        "n": 7,
+        "base": 0.47380952380952385,
+        "transfer": 0.5523809523809523,
+        "canonical_online": 0.5714285714285714,
+        "adaptive_online": 0.569047619047619,
+        "delta_vs_canonical_online": -0.0023809523809523725
+      }
+    },
+    "rows": {
+      "combo_01_light_slippery_kp_zero_camera": {
+        "suite": "combo",
+        "canonical_base": 0.0,
+        "canonical_transfer": 0.8166666666666667,
+        "canonical_online": 0.8666666666666667,
+        "base": 0.0,
+        "online": 0.8666666666666667,
+        "mean_err": 0.07441719044813372,
+        "accepted": true,
+        "analytic_accepted": true,
+        "search_accepted": true,
+        "accepted_candidates": [
+          "arm_gain_1.25"
+        ],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.04807719581183485,
+          "mass_raw_kg": 0.04807719581183485,
+          "mass_confidence": 0.9830460905797136,
+          "grip_force_N": 7.418952584266663,
+          "lifted": true,
+          "box_dz": 0.01358246505260468,
+          "site_dz": 0.014127586778844327,
+          "slip_ratio": 0.03858562221369277,
+          "friction_ratio": 0.4708966135152169,
+          "push_box_disp": 0.012159055262647303,
+          "stiffness_N_per_m": 29640.45290106557,
+          "press_force_max_N": 25.694082260131836
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_01.json"
+      },
+      "combo_02_compliant_kp_zero_camera": {
+        "suite": "combo",
+        "canonical_base": 0.06666666666666667,
+        "canonical_transfer": 0.016666666666666666,
+        "canonical_online": 0.06666666666666667,
+        "base": 0.06666666666666667,
+        "online": 0.06666666666666667,
+        "mean_err": 0.3917053753784155,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [
+          "adapt_compliant_compiled",
+          "adapt_compliant_g080_b+0.12",
+          "adapt_compliant_g120_b-0.25",
+          "adapt_compliant_b+0.20",
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.1935881593992681,
+          "mass_raw_kg": 0.1935881593992681,
+          "mass_confidence": 0.9950237048248771,
+          "grip_force_N": 5.502766668796539,
+          "lifted": true,
+          "box_dz": 0.010276778042316435,
+          "site_dz": 0.014323763147490495,
+          "slip_ratio": 0.28253644405472356,
+          "friction_ratio": 0.0,
+          "push_box_disp": 0.012692918598210371,
+          "stiffness_N_per_m": 81.00123115237228,
+          "press_force_max_N": 2.6584885120391846
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_02.json"
+      },
+      "combo_03_heavy_rough_zero_camera": {
+        "suite": "combo",
+        "canonical_base": 0.0,
+        "canonical_transfer": 0.03333333333333333,
+        "canonical_online": 0.016666666666666666,
+        "base": 0.0,
+        "online": 0.0,
+        "mean_err": 0.38960622398202277,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15",
+          "adapt_slip_arm125_grip_b-0.15",
+          "adapt_slip_grip_only"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.47688868462109635,
+          "mass_raw_kg": 0.47688868462109635,
+          "mass_confidence": 0.9957505955150853,
+          "grip_force_N": 6.373899124497123,
+          "lifted": true,
+          "box_dz": 0.006779898703098294,
+          "site_dz": 0.013924505067595197,
+          "slip_ratio": 0.5130958931620251,
+          "friction_ratio": 1.213333809154757,
+          "push_box_disp": 0.014002930983660683,
+          "stiffness_N_per_m": 6843.797019543961,
+          "press_force_max_N": 10.873966217041016
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_03.json"
+      },
+      "combo_04_nominal_object_kp_zero_camera": {
+        "suite": "combo",
+        "canonical_base": 0.0,
+        "canonical_transfer": 0.9,
+        "canonical_online": 0.85,
+        "base": 0.0,
+        "online": 0.85,
+        "mean_err": 0.06567651455551379,
+        "accepted": true,
+        "analytic_accepted": true,
+        "search_accepted": true,
+        "accepted_candidates": [
+          "group_grip_bias_+0.10"
+        ],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [],
+        "theta_group_est": {
+          "mass_kg": 0.09476515632598378,
+          "mass_raw_kg": 0.09476515632598378,
+          "mass_confidence": 0.9931150617079307,
+          "grip_force_N": 5.234179973602295,
+          "lifted": true,
+          "box_dz": 0.012527297437191012,
+          "site_dz": 0.013360177625084887,
+          "slip_ratio": 0.062340502594072644,
+          "friction_ratio": 1.2510514370225365,
+          "push_box_disp": 0.013581051222499632,
+          "stiffness_N_per_m": 8529.846386526271,
+          "press_force_max_N": 12.961661338806152
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_04.json"
+      },
+      "combo_05_light_goal_kp_camera": {
+        "suite": "combo",
+        "canonical_base": 0.0,
+        "canonical_transfer": 0.8833333333333333,
+        "canonical_online": 0.9,
+        "base": 0.0,
+        "online": 0.9,
+        "mean_err": 0.06152900552829079,
+        "accepted": true,
+        "analytic_accepted": true,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.04868887311804754,
+          "mass_raw_kg": 0.04868887311804754,
+          "mass_confidence": 0.9944752943840043,
+          "grip_force_N": 6.624835729598999,
+          "lifted": true,
+          "box_dz": 0.01379295065999031,
+          "site_dz": 0.014221974727156451,
+          "slip_ratio": 0.030166279676122065,
+          "friction_ratio": 0.47491510383330326,
+          "push_box_disp": 0.012136334474661396,
+          "stiffness_N_per_m": 28301.078083353746,
+          "press_force_max_N": 26.968793569135283
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_05.json"
+      },
+      "combo_06_compliant_probe_noise_camera": {
+        "suite": "combo",
+        "canonical_base": 0.016666666666666666,
+        "canonical_transfer": 0.06666666666666667,
+        "canonical_online": 0.016666666666666666,
+        "base": 0.016666666666666666,
+        "online": 0.016666666666666666,
+        "mean_err": 0.39293161578983393,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [
+          "adapt_compliant_compiled",
+          "adapt_compliant_g080_b+0.12",
+          "adapt_compliant_g120_b-0.25",
+          "adapt_compliant_b+0.20",
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.20075159693171898,
+          "mass_raw_kg": 0.20075159693171898,
+          "mass_confidence": 0.8888357554666737,
+          "grip_force_N": 4.939432476257003,
+          "lifted": true,
+          "box_dz": 0.010075070635082381,
+          "site_dz": 0.01462077632917022,
+          "slip_ratio": 0.31090727275668706,
+          "friction_ratio": 0.0,
+          "push_box_disp": 0.01812208357708374,
+          "stiffness_N_per_m": 1293.727841837378,
+          "press_force_max_N": 2.5909596203411582
+        },
+        "source_file": "logs/cross_engine_adapt_combo_combo_06.json"
+      },
+      "obj_01_green_cube_nominal": {
+        "suite": "objects",
+        "canonical_base": 0.85,
+        "canonical_transfer": 0.95,
+        "canonical_online": 0.9333333333333333,
+        "base": 0.85,
+        "online": 0.9333333333333333,
+        "mean_err": 0.03226568255887564,
+        "accepted": true,
+        "analytic_accepted": false,
+        "search_accepted": true,
+        "accepted_candidates": [
+          "group_grip_bias_+0.10"
+        ],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [],
+        "theta_group_est": {
+          "mass_kg": 0.09765450116210422,
+          "mass_raw_kg": 0.09765450116210422,
+          "mass_confidence": 0.9943959466546054,
+          "grip_force_N": 6.969510818059687,
+          "lifted": true,
+          "box_dz": 0.013972618430852894,
+          "site_dz": 0.014771964563006501,
+          "slip_ratio": 0.054112378129813066,
+          "friction_ratio": 1.2112384241733862,
+          "push_box_disp": 0.013440084370490449,
+          "stiffness_N_per_m": 7963.337561695805,
+          "press_force_max_N": 13.720733642578125
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_01.json"
+      },
+      "obj_02_large_green_cube": {
+        "suite": "objects",
+        "canonical_base": 0.2833333333333333,
+        "canonical_transfer": 0.5833333333333334,
+        "canonical_online": 0.7666666666666667,
+        "base": 0.2833333333333333,
+        "online": 0.7666666666666667,
+        "mean_err": 0.06422314329541814,
+        "accepted": true,
+        "analytic_accepted": false,
+        "search_accepted": true,
+        "accepted_candidates": [
+          "hidden1_gain_0.95",
+          "hidden1_gain_0.95"
+        ],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [],
+        "theta_group_est": {
+          "mass_kg": 0.10595130279265241,
+          "mass_raw_kg": 0.10595130279265241,
+          "mass_confidence": 0.9946878053550103,
+          "grip_force_N": 9.408481884952504,
+          "lifted": true,
+          "box_dz": 0.014248678833246237,
+          "site_dz": 0.015052897706111346,
+          "slip_ratio": 0.053426183354624346,
+          "friction_ratio": 1.083208689785313,
+          "push_box_disp": 0.013503903422306772,
+          "stiffness_N_per_m": 8914.298959611957,
+          "press_force_max_N": 14.881592617224767
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_02.json"
+      },
+      "obj_03_small_blue_cube_light_slippery": {
+        "suite": "objects",
+        "canonical_base": 0.7333333333333333,
+        "canonical_transfer": 0.8,
+        "canonical_online": 0.7333333333333333,
+        "base": 0.7333333333333333,
+        "online": 0.7333333333333333,
+        "mean_err": 0.0929401921192911,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.05017464342298055,
+          "mass_raw_kg": 0.05017464342298055,
+          "mass_confidence": 0.9923686538256103,
+          "grip_force_N": 5.610994845628738,
+          "lifted": true,
+          "box_dz": 0.01496028006076813,
+          "site_dz": 0.015440312385519198,
+          "slip_ratio": 0.031089547462865408,
+          "friction_ratio": 0.6679316532743687,
+          "push_box_disp": 0.012122701093072273,
+          "stiffness_N_per_m": 17166.162457911956,
+          "press_force_max_N": 23.287633376576505
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_03.json"
+      },
+      "obj_04_flat_orange_box": {
+        "suite": "objects",
+        "canonical_base": 0.016666666666666666,
+        "canonical_transfer": 0.0,
+        "canonical_online": 0.016666666666666666,
+        "base": 0.016666666666666666,
+        "online": 0.016666666666666666,
+        "mean_err": 0.32589942343386963,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [],
+        "theta_group_est": {
+          "mass_kg": 0.08841342176325169,
+          "mass_raw_kg": 0.08841342176325169,
+          "mass_confidence": 0.9941319002646816,
+          "grip_force_N": 11.278508186340332,
+          "lifted": true,
+          "box_dz": 0.012631528638303281,
+          "site_dz": 0.013950386843344799,
+          "slip_ratio": 0.09453918517468884,
+          "friction_ratio": 1.0411669638338326,
+          "push_box_disp": 0.012175834192648852,
+          "stiffness_N_per_m": 7813.427413868573,
+          "press_force_max_N": 13.393490635960736
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_04.json"
+      },
+      "obj_05_green_cylinder": {
+        "suite": "objects",
+        "canonical_base": 0.7166666666666667,
+        "canonical_transfer": 0.6666666666666666,
+        "canonical_online": 0.7333333333333333,
+        "base": 0.7166666666666667,
+        "online": 0.7166666666666667,
+        "mean_err": 0.10538996447187476,
+        "accepted": false,
+        "analytic_accepted": true,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_fallback",
+        "holdout_final_ok": false,
+        "adaptive_candidates": [],
+        "theta_group_est": {
+          "mass_kg": 0.09274172025037837,
+          "mass_raw_kg": 0.09274172025037837,
+          "mass_confidence": 0.9948838276723775,
+          "grip_force_N": 9.603101499517564,
+          "lifted": true,
+          "box_dz": 0.013520672172307971,
+          "site_dz": 0.014823284413397649,
+          "slip_ratio": 0.0878760876983744,
+          "friction_ratio": 1.0651259319482433,
+          "push_box_disp": 0.01221634788521111,
+          "stiffness_N_per_m": 16148.545745502068,
+          "press_force_max_N": 22.026485443115234
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_05.json"
+      },
+      "obj_06_heavy_red_cube": {
+        "suite": "objects",
+        "canonical_base": 0.7166666666666667,
+        "canonical_transfer": 0.8666666666666667,
+        "canonical_online": 0.8166666666666667,
+        "base": 0.7166666666666667,
+        "online": 0.8166666666666667,
+        "mean_err": 0.0692814333937388,
+        "accepted": true,
+        "analytic_accepted": true,
+        "search_accepted": true,
+        "accepted_candidates": [
+          "hidden1_gain_0.95"
+        ],
+        "final_source": "final",
+        "holdout_final_ok": true,
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.25029560308329113,
+          "mass_raw_kg": 0.25029560308329113,
+          "mass_confidence": 0.9966433314022817,
+          "grip_force_N": 7.683660864830017,
+          "lifted": true,
+          "box_dz": 0.012129577994346621,
+          "site_dz": 0.013793167272315894,
+          "slip_ratio": 0.12060966456255795,
+          "friction_ratio": 1.1177684840980204,
+          "push_box_disp": 0.013654940218363951,
+          "stiffness_N_per_m": 9543.024600236318,
+          "press_force_max_N": 15.424827541400644
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_06.json"
+      },
+      "obj_07_yellow_sphere": {
+        "suite": "objects",
+        "canonical_base": 0.0,
+        "canonical_transfer": 0.0,
+        "canonical_online": 0.0,
+        "base": 0.0,
+        "online": 0.0,
+        "mean_err": 0.7868767641729875,
+        "accepted": false,
+        "analytic_accepted": false,
+        "search_accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "holdout_final_ok": null,
+        "adaptive_candidates": [
+          "adapt_slip_arm125_grip_b-0.15",
+          "adapt_slip_grip_only",
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "theta_group_est": {
+          "mass_kg": 0.06672709493772375,
+          "mass_raw_kg": 0.06672709493772375,
+          "mass_confidence": 0.9623525059120608,
+          "grip_force_N": 9.19381487708587,
+          "lifted": true,
+          "box_dz": 0.005908673629164696,
+          "site_dz": 0.015095509841218963,
+          "slip_ratio": 0.6085807176230114,
+          "friction_ratio": 0.0,
+          "push_box_disp": 0.02285368873377748,
+          "stiffness_N_per_m": null,
+          "press_force_max_N": 0.0
+        },
+        "source_file": "logs/cross_engine_adapt_objects_obj_07.json"
+      }
+    }
+  },
+  "matrix": {
+    "mean": {
+      "n": 16,
+      "base": 0.5916666666666667,
+      "canonical_online": 0.9270833333333334,
+      "adaptive_online": 0.9270833333333334,
+      "delta_vs_canonical_online": 0.0
+    },
+    "rows": {
+      "xarm7__combo_01": {
+        "robot": "xarm7",
+        "short": "combo_01",
+        "canonical_base": 0.0,
+        "canonical_online": 1.0,
+        "online": 1.0,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [],
+        "source_file": "logs/cross_engine_matrix_adapt_xarm7_combo_01.json"
+      },
+      "xarm7__combo_03": {
+        "robot": "xarm7",
+        "short": "combo_03",
+        "canonical_base": 0.5666666666666667,
+        "canonical_online": 0.9666666666666667,
+        "online": 0.9666666666666667,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_xarm7_combo_03.json"
+      },
+      "xarm7__obj_02": {
+        "robot": "xarm7",
+        "short": "obj_02",
+        "canonical_base": 0.8833333333333333,
+        "canonical_online": 0.9833333333333333,
+        "online": 0.9833333333333333,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [
+          "adapt_compliant_compiled",
+          "adapt_compliant_g080_b+0.12",
+          "adapt_compliant_g120_b-0.25",
+          "adapt_compliant_b+0.20"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_xarm7_obj_02.json"
+      },
+      "xarm7__obj_06": {
+        "robot": "xarm7",
+        "short": "obj_06",
+        "canonical_base": 0.9833333333333333,
+        "canonical_online": 0.9833333333333333,
+        "online": 0.9833333333333333,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_xarm7_obj_06.json"
+      },
+      "kuka_iiwa_14__combo_01": {
+        "robot": "kuka_iiwa_14",
+        "short": "combo_01",
+        "canonical_base": 0.016666666666666666,
+        "canonical_online": 0.6666666666666666,
+        "online": 0.6666666666666666,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [],
+        "source_file": "logs/cross_engine_matrix_adapt_kuka_iiwa_14_combo_01.json"
+      },
+      "kuka_iiwa_14__combo_03": {
+        "robot": "kuka_iiwa_14",
+        "short": "combo_03",
+        "canonical_base": 0.4166666666666667,
+        "canonical_online": 0.7333333333333333,
+        "online": 0.7333333333333333,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kuka_iiwa_14_combo_03.json"
+      },
+      "kuka_iiwa_14__obj_02": {
+        "robot": "kuka_iiwa_14",
+        "short": "obj_02",
+        "canonical_base": 0.9333333333333333,
+        "canonical_online": 0.9333333333333333,
+        "online": 0.9333333333333333,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kuka_iiwa_14_obj_02.json"
+      },
+      "kuka_iiwa_14__obj_06": {
+        "robot": "kuka_iiwa_14",
+        "short": "obj_06",
+        "canonical_base": 0.9666666666666667,
+        "canonical_online": 0.9666666666666667,
+        "online": 0.9666666666666667,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kuka_iiwa_14_obj_06.json"
+      },
+      "kinova_gen3__combo_01": {
+        "robot": "kinova_gen3",
+        "short": "combo_01",
+        "canonical_base": 0.23333333333333334,
+        "canonical_online": 0.8333333333333334,
+        "online": 0.8333333333333334,
+        "accepted": true,
+        "accepted_candidates": [
+          "group_grip_bias_+0.10"
+        ],
+        "final_source": "final",
+        "adaptive_candidates": [],
+        "source_file": "logs/cross_engine_matrix_adapt_kinova_gen3_combo_01.json"
+      },
+      "kinova_gen3__combo_03": {
+        "robot": "kinova_gen3",
+        "short": "combo_03",
+        "canonical_base": 0.0,
+        "canonical_online": 1.0,
+        "online": 1.0,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kinova_gen3_combo_03.json"
+      },
+      "kinova_gen3__obj_02": {
+        "robot": "kinova_gen3",
+        "short": "obj_02",
+        "canonical_base": 1.0,
+        "canonical_online": 1.0,
+        "online": 1.0,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kinova_gen3_obj_02.json"
+      },
+      "kinova_gen3__obj_06": {
+        "robot": "kinova_gen3",
+        "short": "obj_06",
+        "canonical_base": 1.0,
+        "canonical_online": 1.0,
+        "online": 1.0,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_kinova_gen3_obj_06.json"
+      },
+      "unitree_g1__combo_01": {
+        "robot": "unitree_g1",
+        "short": "combo_01",
+        "canonical_base": 0.35,
+        "canonical_online": 0.85,
+        "online": 0.85,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [],
+        "source_file": "logs/cross_engine_matrix_adapt_unitree_g1_combo_01.json"
+      },
+      "unitree_g1__combo_03": {
+        "robot": "unitree_g1",
+        "short": "combo_03",
+        "canonical_base": 0.15,
+        "canonical_online": 0.95,
+        "online": 0.95,
+        "accepted": true,
+        "accepted_candidates": [],
+        "final_source": "final",
+        "adaptive_candidates": [
+          "adapt_heavy_compiled",
+          "adapt_heavy_b-0.15",
+          "adapt_heavy_g145_b-0.15"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_unitree_g1_combo_03.json"
+      },
+      "unitree_g1__obj_02": {
+        "robot": "unitree_g1",
+        "short": "obj_02",
+        "canonical_base": 0.9833333333333333,
+        "canonical_online": 0.9833333333333333,
+        "online": 0.9833333333333333,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_unitree_g1_obj_02.json"
+      },
+      "unitree_g1__obj_06": {
+        "robot": "unitree_g1",
+        "short": "obj_06",
+        "canonical_base": 0.9833333333333333,
+        "canonical_online": 0.9833333333333333,
+        "online": 0.9833333333333333,
+        "accepted": false,
+        "accepted_candidates": [],
+        "final_source": "base_rejected",
+        "adaptive_candidates": [
+          "adapt_light_compiled",
+          "adapt_light_armcalc_b-0.15",
+          "adapt_light_arm1_b-0.10"
+        ],
+        "source_file": "logs/cross_engine_matrix_adapt_unitree_g1_obj_06.json"
+      }
+    }
+  }
+}

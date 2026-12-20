@@ -1,0 +1,206 @@
+{
+  "panda": {
+    "success": 0.9,
+    "mean_err": 0.04322556766005346,
+    "mean_best_err": 0.03950439276218196,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 0.85,
+        "mean_final_err": 0.051769655939476564
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 0.9,
+        "mean_final_err": 0.045402539227510995
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 0.95,
+        "mean_final_err": 0.03250450781317284
+      }
+    ],
+    "sim_dt": 0.002,
+    "reset_obs_parity_max_abs": 1.2568707461468875e-06
+  },
+  "xarm7": {
+    "success": 0.9833333333333333,
+    "mean_err": 0.016477440461917802,
+    "mean_best_err": 0.01174661282982823,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.012824336901768632
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.012334246483479151
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 0.95,
+        "mean_final_err": 0.024273738000505612
+      }
+    ],
+    "sim_dt": 0.002
+  },
+  "kinova_gen3": {
+    "success": 1.0,
+    "mean_err": 0.003950320541521807,
+    "mean_best_err": 0.0019458087807361698,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.003266099017602199
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.004684855008869138
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.0039000075980940864
+      }
+    ],
+    "sim_dt": 0.002
+  },
+  "kuka_iiwa_14": {
+    "success": 0.95,
+    "mean_err": 0.033825487171281116,
+    "mean_best_err": 0.012537195632103182,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.01826074750151076
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 0.9,
+        "mean_final_err": 0.0495020805820999
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 0.95,
+        "mean_final_err": 0.03371363343023271
+      }
+    ],
+    "sim_dt": 0.002
+  },
+  "flexiv_rizon4": {
+    "success": 0.9833333333333333,
+    "mean_err": 0.028759318279110647,
+    "mean_best_err": 0.023558288053966026,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 0.95,
+        "mean_final_err": 0.04369771717014019
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.022254875042046863
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.020325362625144863
+      }
+    ],
+    "sim_dt": 0.002
+  },
+  "franka_fr3": {
+    "success": 1.0,
+    "mean_err": 0.007293142645767259,
+    "mean_best_err": 0.004118965823231538,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.007623209721964559
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.006352029508303982
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.00790418870703324
+      }
+    ],
+    "sim_dt": 0.002
+  },
+  "unitree_g1": {
+    "success": 0.9833333333333333,
+    "mean_err": 0.027330984210151864,
+    "mean_best_err": 0.009631353870493397,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 20,
+    "per_seed": [
+      {
+        "seed": 0,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.025868210734417092
+      },
+      {
+        "seed": 1,
+        "success_final_0.05": 1.0,
+        "mean_final_err": 0.025310704051377926
+      },
+      {
+        "seed": 2,
+        "success_final_0.05": 0.95,
+        "mean_final_err": 0.030814037844660573
+      }
+    ],
+    "sim_dt": 0.002
+  }
+}

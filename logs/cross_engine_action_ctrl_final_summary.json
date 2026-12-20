@@ -1,0 +1,48 @@
+{
+  "validated_cells": {
+    "combo_03_heavy_rough_zero_camera": {
+      "action": "hold_scale_0.5",
+      "official60_delta": 0.18333333333333335,
+      "extra_delta": 0.08333333333333334,
+      "combined120_delta": 0.13333333333333333
+    },
+    "obj_03_small_blue_cube_light_slippery": {
+      "action": "hold_scale_0.7",
+      "official60_delta": 0.03333333333333344,
+      "extra_delta": 0.09999999999999998,
+      "combined120_delta": 0.06666666666666665
+    },
+    "matrix:kuka_iiwa_14__combo_01": {
+      "action": "hold_scale_0.5",
+      "official60_delta": 0.01666666666666672,
+      "extra_delta": 0.09999999999999998,
+      "combined120_delta": 0.05833333333333335
+    }
+  },
+  "rejected_on_holdout": {
+    "combo_02_compliant_kp_zero_camera": {
+      "action": "slip_pause_5",
+      "official60_delta": -0.016666666666666663,
+      "extra_delta": 0.016666666666666663,
+      "extra_accepted": false
+    },
+    "obj_06_heavy_red_cube": {
+      "action": "gate_d08_scale0.6",
+      "official60_delta": -0.06666666666666665,
+      "extra_delta": 0.06666666666666665,
+      "extra_accepted": true
+    }
+  },
+  "group_objects": {
+    "canonical60": 0.5166666666666667,
+    "controller60": 0.5333333333333333,
+    "canonical120": 0.5173076923076922,
+    "controller120": 0.5326923076923077
+  },
+  "matrix": {
+    "canonical60": 0.9270833333333334,
+    "controller60": 0.928125,
+    "canonical120": 0.9354166666666667,
+    "controller120": 0.9390625
+  }
+}

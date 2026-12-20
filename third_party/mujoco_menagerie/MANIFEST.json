@@ -1,0 +1,265 @@
+{
+  "kinova_gen3": {
+    "path": "third_party/mujoco_menagerie/kinova_gen3/gen3.xml",
+    "nq": 7,
+    "nv": 7,
+    "nu": 7,
+    "hinge_or_slide_joints": [
+      "joint_1",
+      "joint_2",
+      "joint_3",
+      "joint_4",
+      "joint_5",
+      "joint_6",
+      "joint_7"
+    ],
+    "free_joints": [],
+    "actuators": [
+      "joint_1",
+      "joint_2",
+      "joint_3",
+      "joint_4",
+      "joint_5",
+      "joint_6",
+      "joint_7"
+    ],
+    "sites": [
+      "pinch_site"
+    ],
+    "keyframes": [
+      "home",
+      "retract"
+    ],
+    "mesh_count": 8
+  },
+  "ufactory_xarm7": {
+    "path": "third_party/mujoco_menagerie/ufactory_xarm7/xarm7.xml",
+    "nq": 13,
+    "nv": 13,
+    "nu": 8,
+    "hinge_or_slide_joints": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "joint7",
+      "left_driver_joint",
+      "left_finger_joint",
+      "left_inner_knuckle_joint",
+      "right_driver_joint",
+      "right_finger_joint",
+      "right_inner_knuckle_joint"
+    ],
+    "free_joints": [],
+    "actuators": [
+      "act1",
+      "act2",
+      "act3",
+      "act4",
+      "act5",
+      "act6",
+      "act7",
+      "gripper"
+    ],
+    "sites": [
+      "link_tcp"
+    ],
+    "keyframes": [
+      "home"
+    ],
+    "mesh_count": 16
+  },
+  "kuka_iiwa_14": {
+    "path": "third_party/mujoco_menagerie/kuka_iiwa_14/iiwa14.xml",
+    "nq": 7,
+    "nv": 7,
+    "nu": 7,
+    "hinge_or_slide_joints": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "joint7"
+    ],
+    "free_joints": [],
+    "actuators": [
+      "actuator1",
+      "actuator2",
+      "actuator3",
+      "actuator4",
+      "actuator5",
+      "actuator6",
+      "actuator7"
+    ],
+    "sites": [
+      "attachment_site"
+    ],
+    "keyframes": [
+      "home"
+    ],
+    "mesh_count": 13
+  },
+  "flexiv_rizon4": {
+    "path": "third_party/mujoco_menagerie/flexiv_rizon4/flexiv_rizon4.xml",
+    "nq": 7,
+    "nv": 7,
+    "nu": 7,
+    "hinge_or_slide_joints": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "joint7"
+    ],
+    "free_joints": [],
+    "actuators": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6",
+      "joint7"
+    ],
+    "sites": [],
+    "keyframes": [
+      "home"
+    ],
+    "mesh_count": 14
+  },
+  "franka_fr3": {
+    "path": "third_party/mujoco_menagerie/franka_fr3/fr3.xml",
+    "nq": 7,
+    "nv": 7,
+    "nu": 7,
+    "hinge_or_slide_joints": [
+      "fr3_joint1",
+      "fr3_joint2",
+      "fr3_joint3",
+      "fr3_joint4",
+      "fr3_joint5",
+      "fr3_joint6",
+      "fr3_joint7"
+    ],
+    "free_joints": [],
+    "actuators": [
+      "fr3_joint1",
+      "fr3_joint2",
+      "fr3_joint3",
+      "fr3_joint4",
+      "fr3_joint5",
+      "fr3_joint6",
+      "fr3_joint7"
+    ],
+    "sites": [
+      "attachment_site"
+    ],
+    "keyframes": [
+      "home"
+    ],
+    "mesh_count": 36
+  },
+  "unitree_g1": {
+    "path": "third_party/mujoco_menagerie/unitree_g1/g1.xml",
+    "nq": 36,
+    "nv": 35,
+    "nu": 29,
+    "hinge_or_slide_joints": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "free_joints": [
+      "floating_base_joint"
+    ],
+    "actuators": [
+      "left_hip_pitch_joint",
+      "left_hip_roll_joint",
+      "left_hip_yaw_joint",
+      "left_knee_joint",
+      "left_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_hip_pitch_joint",
+      "right_hip_roll_joint",
+      "right_hip_yaw_joint",
+      "right_knee_joint",
+      "right_ankle_pitch_joint",
+      "right_ankle_roll_joint",
+      "waist_yaw_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "left_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "left_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_shoulder_pitch_joint",
+      "right_shoulder_roll_joint",
+      "right_shoulder_yaw_joint",
+      "right_elbow_joint",
+      "right_wrist_roll_joint",
+      "right_wrist_pitch_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "sites": [
+      "imu_in_pelvis",
+      "left_foot",
+      "right_foot",
+      "imu_in_torso"
+    ],
+    "keyframes": [
+      "stand"
+    ],
+    "mesh_count": 35
+  },
+  "_metadata": {
+    "source": "https://github.com/google-deepmind/mujoco_menagerie",
+    "commit": "c78175e250ba36b0c131b8886bdce64eb77bb22a",
+    "licenses": {
+      "kinova_gen3": "Copyright (c) 2018, Kinova inc.",
+      "ufactory_xarm7": "Copyright (c) 2018, UFACTORY Inc.",
+      "kuka_iiwa_14": "All components of Drake are licensed under the BSD 3-Clause License",
+      "flexiv_rizon4": "",
+      "franka_fr3": "",
+      "unitree_g1": "Copyright (c) 2016-2023 HangZhou YuShu TECHNOLOGY CO.,LTD. (\"Unitree Robotics\")"
+    },
+    "snapshot_date": "2026-12-18",
+    "local_generated": [
+      "ufactory_xarm7/xarm7_pickcube.xml (PickCube task wrapper: floor, box, mocap target, gripper site)"
+    ]
+  }
+}

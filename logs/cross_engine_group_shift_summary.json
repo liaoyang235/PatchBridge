@@ -1,0 +1,1567 @@
+{
+  "engine": "genesis_cpu",
+  "sim_dt": 0.002,
+  "probe_sim_dt": 0.001,
+  "episodes_per_seed": 20,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_scripts": [
+    "src/cross_engine_genesis_agent.py",
+    "src/cross_engine_genesis_online.py",
+    "src/eval_cross_engine_transfer60.py"
+  ],
+  "scenarios": {
+    "combo_01_light_slippery_kp_zero_camera": {
+      "suite": "combo",
+      "base": 0.0,
+      "base_mean_err": 0.39083207797293756,
+      "mujoco_transferred_agent": 0.8166666666666667,
+      "transferred_mean_err": 0.07085363335420776,
+      "genesis_online_adapted": 0.8666666666666667,
+      "online_mean_err": 0.07441719044813372,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          699.9999999999997,
+          699.9999999999939,
+          524.999999999999,
+          525.0000000000001,
+          209.99999999999977,
+          209.99999999999864,
+          210.00000000000026
+        ],
+        "kv": [
+          19.999999999999943,
+          19.999999999999968,
+          3.999999999999971,
+          3.999999999999993,
+          2.0000000000000018,
+          1.9999999999999658,
+          2.000000000000009
+        ],
+        "kp_scale": [
+          0.6999999999999996,
+          0.6999999999999938,
+          0.6999999999999986,
+          0.7000000000000002,
+          0.6999999999999993,
+          0.6999999999999954,
+          0.7000000000000008
+        ],
+        "kv_scale": [
+          0.9999999999999986,
+          0.9999999999999992,
+          0.9999999999999964,
+          0.9999999999999991,
+          1.0000000000000004,
+          0.9999999999999915,
+          1.0000000000000022
+        ],
+        "zero_offset": [
+          0.03,
+          -0.020000000000000493,
+          0.02000000000000005,
+          -0.014999999999999845,
+          0.010000000000000014,
+          -0.009999999999999926,
+          0.009999999999999981
+        ],
+        "torque_fit_rms": 1.4110682208441172,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.030104082822799638,
+        -0.019791357684880495,
+        0.012806122452020646
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_01.json",
+      "online_source": "logs/cross_engine_combo_online_combo_01.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_01.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": true,
+      "online_space_obs_accepted": true,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.39083207797293756
+        },
+        "obs_bias_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.40602338946422445
+        },
+        "space_only": {
+          "success": 0.03333333333333333,
+          "mean_err": 0.37451505106515653
+        },
+        "analytic": {
+          "success": 0.8166666666666667,
+          "mean_err": 0.09876086486220463
+        },
+        "online_adapted": {
+          "success": 0.8666666666666667,
+          "mean_err": 0.07441719044813372
+        }
+      }
+    },
+    "combo_02_compliant_kp_zero_camera": {
+      "suite": "combo",
+      "base": 0.06666666666666667,
+      "base_mean_err": 0.3917053753784155,
+      "mujoco_transferred_agent": 0.016666666666666666,
+      "transferred_mean_err": 0.3910276063832029,
+      "genesis_online_adapted": 0.06666666666666667,
+      "online_mean_err": 0.3917053753784155,
+      "online_accepted": false,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          800.0,
+          800.0000000000022,
+          599.9999999999995,
+          599.9999999999952,
+          240.00000000000168,
+          240.00000000000037,
+          240.0000000000005
+        ],
+        "kv": [
+          20.000000000000018,
+          19.999999999999837,
+          3.9999999999999507,
+          4.00000000000335,
+          2.000000000000009,
+          1.9999999999999956,
+          2.0000000000000004
+        ],
+        "kp_scale": [
+          0.8,
+          0.8000000000000022,
+          0.7999999999999994,
+          0.7999999999999936,
+          0.8000000000000056,
+          0.8000000000000013,
+          0.8000000000000017
+        ],
+        "kv_scale": [
+          1.0000000000000004,
+          0.9999999999999959,
+          0.9999999999999938,
+          1.0000000000004188,
+          1.0000000000000022,
+          0.9999999999999989,
+          1.0
+        ],
+        "zero_offset": [
+          0.02,
+          -0.014999999999999862,
+          0.010000000000000009,
+          -0.009999999999999672,
+          0.004999999999999975,
+          -0.004999999999999896,
+          0.0049999999999999585
+        ],
+        "torque_fit_rms": 1.5086572871653094,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        -0.028895932435989424,
+        0.020208642818033695,
+        -0.013193879015743731
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_02.json",
+      "online_source": "logs/cross_engine_combo_online_combo_02.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_02.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "rejected",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3917053753784155
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.41226533083549216
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.4145323315685218
+        },
+        "analytic": {
+          "success": 0.1,
+          "mean_err": 0.3708296424811358
+        },
+        "online_adapted": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3917053753784155
+        }
+      }
+    },
+    "combo_03_heavy_rough_zero_camera": {
+      "suite": "combo",
+      "base": 0.0,
+      "base_mean_err": 0.38960622398202277,
+      "mujoco_transferred_agent": 0.03333333333333333,
+      "transferred_mean_err": 0.38693596470604535,
+      "genesis_online_adapted": 0.016666666666666666,
+      "online_mean_err": 0.3767374773744976,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          750.0000000000008,
+          750.0000000000139,
+          562.4999999999998,
+          562.4999999999998,
+          224.99999999999997,
+          225.00000000000125,
+          225.00000000000185
+        ],
+        "kv": [
+          19.999999999999993,
+          20.000000000000757,
+          3.9999999999999654,
+          4.000000000005724,
+          1.9999999999999953,
+          2.000000000000053,
+          2.0000000000000115
+        ],
+        "kp_scale": [
+          0.7500000000000008,
+          0.7500000000000139,
+          0.7499999999999997,
+          0.7499999999999997,
+          0.7499999999999999,
+          0.7500000000000042,
+          0.7500000000000061
+        ],
+        "kv_scale": [
+          0.9999999999999998,
+          1.0000000000000189,
+          0.9999999999999957,
+          1.0000000000007154,
+          0.9999999999999989,
+          1.0000000000000133,
+          1.0000000000000029
+        ],
+        "zero_offset": [
+          0.03999999999999997,
+          -0.029999999999999152,
+          0.019999999999999997,
+          -0.02000000000000001,
+          0.009999999999999992,
+          -0.0100000000000001,
+          0.014999999999999986
+        ],
+        "torque_fit_rms": 1.4604851400474044,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.02510408759117122,
+        0.015208642231300473,
+        0.0108061221241951
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_03.json",
+      "online_source": "logs/cross_engine_combo_online_combo_03.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_03.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.38960622398202277
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.3873178625745575
+        },
+        "space_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.38065873460529703
+        },
+        "analytic": {
+          "success": 0.03333333333333333,
+          "mean_err": 0.37644011988135645
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.3767374773744976
+        }
+      }
+    },
+    "combo_04_nominal_object_kp_zero_camera": {
+      "suite": "combo",
+      "base": 0.0,
+      "base_mean_err": 0.3946145787178381,
+      "mujoco_transferred_agent": 0.9,
+      "transferred_mean_err": 0.047872216688312194,
+      "genesis_online_adapted": 0.85,
+      "online_mean_err": 0.06567651455551379,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          750.0000000000008,
+          750.0000000000139,
+          562.5000000000015,
+          562.4999999999995,
+          225.000000000003,
+          225.00000000000168,
+          225.0000000000015
+        ],
+        "kv": [
+          19.999999999999993,
+          20.000000000000757,
+          4.000000000000073,
+          4.000000000005693,
+          2.000000000000031,
+          2.000000000000062,
+          2.000000000000011
+        ],
+        "kp_scale": [
+          0.7500000000000008,
+          0.7500000000000139,
+          0.750000000000002,
+          0.7499999999999994,
+          0.75000000000001,
+          0.7500000000000056,
+          0.750000000000005
+        ],
+        "kv_scale": [
+          0.9999999999999998,
+          1.0000000000000189,
+          1.000000000000009,
+          1.0000000000007117,
+          1.0000000000000078,
+          1.0000000000000155,
+          1.0000000000000027
+        ],
+        "zero_offset": [
+          0.03999999999999997,
+          -0.029999999999999152,
+          0.029999999999999933,
+          -0.024999999999999842,
+          0.019999999999999924,
+          -0.015000000000000001,
+          0.010000000000000005
+        ],
+        "torque_fit_rms": 1.4604851400474048,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.040104073286056474,
+        -0.0247913571074605,
+        0.015806121081113816
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_04.json",
+      "online_source": "logs/cross_engine_combo_online_combo_04.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_04.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": true,
+      "online_space_obs_accepted": true,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.3946145787178381
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.39084980583575474
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.4008902492752707
+        },
+        "analytic": {
+          "success": 0.8833333333333333,
+          "mean_err": 0.05938712952646086
+        },
+        "online_adapted": {
+          "success": 0.85,
+          "mean_err": 0.06567651455551379
+        }
+      }
+    },
+    "combo_05_light_goal_kp_camera": {
+      "suite": "combo",
+      "base": 0.0,
+      "base_mean_err": 0.40861015286836155,
+      "mujoco_transferred_agent": 0.8833333333333333,
+      "transferred_mean_err": 0.04352778650792935,
+      "genesis_online_adapted": 0.9,
+      "online_mean_err": 0.06152900552829079,
+      "online_accepted": true,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          799.9999999999991,
+          799.9999999999966,
+          599.9999999999995,
+          599.9999999999952,
+          240.00000000000168,
+          240.00000000000037,
+          240.0000000000005
+        ],
+        "kv": [
+          20.000000000000004,
+          19.99999999999995,
+          3.9999999999999507,
+          4.00000000000335,
+          2.000000000000009,
+          1.9999999999999956,
+          2.0000000000000004
+        ],
+        "kp_scale": [
+          0.799999999999999,
+          0.7999999999999966,
+          0.7999999999999994,
+          0.7999999999999936,
+          0.8000000000000056,
+          0.8000000000000013,
+          0.8000000000000017
+        ],
+        "kv_scale": [
+          1.0,
+          0.9999999999999988,
+          0.9999999999999938,
+          1.0000000000004188,
+          1.0000000000000022,
+          0.9999999999999989,
+          1.0
+        ],
+        "zero_offset": [
+          0.015000000000000015,
+          -0.010000000000000243,
+          0.010000000000000009,
+          -0.009999999999999672,
+          0.004999999999999975,
+          -0.004999999999999896,
+          0.0049999999999999585
+        ],
+        "torque_fit_rms": 1.5086572871653021,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.020104092359542802,
+        -0.019791357684880495,
+        0.0108061221241951
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_05.json",
+      "online_source": "logs/cross_engine_combo_online_combo_05.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_05.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": true,
+      "online_space_obs_accepted": true,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "analytic",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.40861015286836155
+        },
+        "obs_bias_only": {
+          "success": 0.5166666666666667,
+          "mean_err": 0.14340913223237564
+        },
+        "space_only": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.3755180798636879
+        },
+        "analytic": {
+          "success": 0.9,
+          "mean_err": 0.06152900552829079
+        },
+        "online_adapted": {
+          "success": 0.9,
+          "mean_err": 0.06152900552829079
+        }
+      }
+    },
+    "combo_06_compliant_probe_noise_camera": {
+      "suite": "combo",
+      "base": 0.016666666666666666,
+      "base_mean_err": 0.39293161578983393,
+      "mujoco_transferred_agent": 0.06666666666666667,
+      "transferred_mean_err": 0.37505100580197215,
+      "genesis_online_adapted": 0.016666666666666666,
+      "online_mean_err": 0.39293161578983393,
+      "online_accepted": false,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          700.0000000000006,
+          699.9999999999939,
+          525.0000000000006,
+          525.0000000000001,
+          209.99999999999977,
+          209.99999999999864,
+          210.00000000000026
+        ],
+        "kv": [
+          19.999999999999996,
+          19.999999999999968,
+          3.9999999999999893,
+          3.999999999999993,
+          2.0000000000000018,
+          1.9999999999999658,
+          2.000000000000009
+        ],
+        "kp_scale": [
+          0.7000000000000006,
+          0.6999999999999938,
+          0.7000000000000007,
+          0.7000000000000002,
+          0.6999999999999993,
+          0.6999999999999954,
+          0.7000000000000008
+        ],
+        "kv_scale": [
+          0.9999999999999999,
+          0.9999999999999992,
+          0.9999999999999987,
+          0.9999999999999991,
+          1.0000000000000004,
+          0.9999999999999915,
+          1.0000000000000022
+        ],
+        "zero_offset": [
+          0.02499999999999998,
+          -0.020000000000000493,
+          0.014999999999999973,
+          -0.014999999999999845,
+          0.010000000000000014,
+          -0.009999999999999926,
+          0.009999999999999981
+        ],
+        "torque_fit_rms": 1.4110682208441199,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        -0.03389592766761784,
+        0.020208642818033695,
+        0.008806121796369554
+      ],
+      "agent_source": "logs/cross_engine_combo_agent_combo_06.json",
+      "online_source": "logs/cross_engine_combo_online_combo_06.json",
+      "transferred_source": "logs/cross_engine_transfer60_combo_combo_06.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "rejected",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.39293161578983393
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.401820524373962
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.39681968170420956
+        },
+        "analytic": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.4123098373801054
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.39293161578983393
+        }
+      }
+    },
+    "obj_01_green_cube_nominal": {
+      "suite": "objects",
+      "base": 0.85,
+      "base_mean_err": 0.04933780715901118,
+      "mujoco_transferred_agent": 0.95,
+      "transferred_mean_err": 0.026219806682168643,
+      "genesis_online_adapted": 0.9333333333333333,
+      "online_mean_err": 0.03226568255887564,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.003806120976805688
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_01.json",
+      "online_source": "logs/cross_engine_objects_online_obj_01.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_01.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.85,
+          "mean_err": 0.04933780715901118
+        },
+        "obs_bias_only": {
+          "success": 0.9,
+          "mean_err": 0.034361651070826414
+        },
+        "space_only": {
+          "success": 0.85,
+          "mean_err": 0.04933780715901118
+        },
+        "analytic": {
+          "success": 0.9,
+          "mean_err": 0.034361651070826414
+        },
+        "online_adapted": {
+          "success": 0.9333333333333333,
+          "mean_err": 0.03226568255887564
+        }
+      }
+    },
+    "obj_02_large_green_cube": {
+      "suite": "objects",
+      "base": 0.2833333333333333,
+      "base_mean_err": 0.09779260824522155,
+      "mujoco_transferred_agent": 0.5833333333333334,
+      "transferred_mean_err": 0.09824768253859352,
+      "genesis_online_adapted": 0.7666666666666667,
+      "online_mean_err": 0.06422314329541814,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.0038061200976371792
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_02.json",
+      "online_source": "logs/cross_engine_objects_online_obj_02.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_02.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.2833333333333333,
+          "mean_err": 0.09779260824522155
+        },
+        "obs_bias_only": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.07363848454698953
+        },
+        "space_only": {
+          "success": 0.2833333333333333,
+          "mean_err": 0.09779260824522155
+        },
+        "analytic": {
+          "success": 0.06666666666666667,
+          "mean_err": 0.07363848454698953
+        },
+        "online_adapted": {
+          "success": 0.7666666666666667,
+          "mean_err": 0.06422314329541814
+        }
+      }
+    },
+    "obj_03_small_blue_cube_light_slippery": {
+      "suite": "objects",
+      "base": 0.7333333333333333,
+      "base_mean_err": 0.0929401921192911,
+      "mujoco_transferred_agent": 0.8,
+      "transferred_mean_err": 0.06384023495494315,
+      "genesis_online_adapted": 0.7333333333333333,
+      "online_mean_err": 0.0929401921192911,
+      "online_accepted": false,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.0038061227872967715
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_03.json",
+      "online_source": "logs/cross_engine_objects_online_obj_03.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_03.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "rejected",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        },
+        "obs_bias_only": {
+          "success": 0.7,
+          "mean_err": 0.09147612904072393
+        },
+        "space_only": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        },
+        "analytic": {
+          "success": 0.7,
+          "mean_err": 0.09147612904072393
+        },
+        "online_adapted": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.0929401921192911
+        }
+      }
+    },
+    "obj_04_flat_orange_box": {
+      "suite": "objects",
+      "base": 0.016666666666666666,
+      "base_mean_err": 0.32589942343386963,
+      "mujoco_transferred_agent": 0.0,
+      "transferred_mean_err": 0.3688859048418807,
+      "genesis_online_adapted": 0.016666666666666666,
+      "online_mean_err": 0.32589942343386963,
+      "online_accepted": false,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.0038061230108141896
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_04.json",
+      "online_source": "logs/cross_engine_objects_online_obj_04.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_04.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "rejected",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.3391176390966286
+        },
+        "space_only": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        },
+        "analytic": {
+          "success": 0.0,
+          "mean_err": 0.3391176390966286
+        },
+        "online_adapted": {
+          "success": 0.016666666666666666,
+          "mean_err": 0.32589942343386963
+        }
+      }
+    },
+    "obj_05_green_cylinder": {
+      "suite": "objects",
+      "base": 0.7166666666666667,
+      "base_mean_err": 0.10538996447187476,
+      "mujoco_transferred_agent": 0.6666666666666666,
+      "transferred_mean_err": 0.11180660477933005,
+      "genesis_online_adapted": 0.7333333333333333,
+      "online_mean_err": 0.10710452247206341,
+      "online_accepted": true,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.003806120976805688
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_05.json",
+      "online_source": "logs/cross_engine_objects_online_obj_05.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_05.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": true,
+      "online_space_obs_accepted": true,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "analytic",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.10538996447187476
+        },
+        "obs_bias_only": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        },
+        "space_only": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.10538996447187476
+        },
+        "analytic": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        },
+        "online_adapted": {
+          "success": 0.7333333333333333,
+          "mean_err": 0.10710452247206341
+        }
+      }
+    },
+    "obj_06_heavy_red_cube": {
+      "suite": "objects",
+      "base": 0.7166666666666667,
+      "base_mean_err": 0.08516340176340023,
+      "mujoco_transferred_agent": 0.8666666666666667,
+      "transferred_mean_err": 0.07480743128194796,
+      "genesis_online_adapted": 0.8166666666666667,
+      "online_mean_err": 0.0692814333937388,
+      "online_accepted": true,
+      "online_search_accepted": true,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.0038061231672763818
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_06.json",
+      "online_source": "logs/cross_engine_objects_online_obj_06.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_06.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": true,
+      "online_space_obs_accepted": true,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "search",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.08516340176340023
+        },
+        "obs_bias_only": {
+          "success": 0.7833333333333333,
+          "mean_err": 0.08760250618397956
+        },
+        "space_only": {
+          "success": 0.7166666666666667,
+          "mean_err": 0.08516340176340023
+        },
+        "analytic": {
+          "success": 0.7833333333333333,
+          "mean_err": 0.08760250618397956
+        },
+        "online_adapted": {
+          "success": 0.8166666666666667,
+          "mean_err": 0.0692814333937388
+        }
+      }
+    },
+    "obj_07_yellow_sphere": {
+      "suite": "objects",
+      "base": 0.0,
+      "base_mean_err": 0.7868767641729875,
+      "mujoco_transferred_agent": 0.0,
+      "transferred_mean_err": 0.7439443024398624,
+      "genesis_online_adapted": 0.0,
+      "online_mean_err": 0.7868767641729875,
+      "online_accepted": false,
+      "online_search_accepted": false,
+      "theta_space": {
+        "action_delay_steps": 0,
+        "kp": [
+          999.9999999999997,
+          999.9999999999998,
+          749.9999999999998,
+          750.0000000000001,
+          300.00000000000006,
+          300.00000000000074,
+          299.99999999999886
+        ],
+        "kv": [
+          19.99999999999997,
+          19.999999999999932,
+          4.0000000000000115,
+          4.00000000000004,
+          1.9999999999999973,
+          2.000000000000008,
+          2.0000000000000124
+        ],
+        "kp_scale": [
+          0.9999999999999997,
+          0.9999999999999998,
+          0.9999999999999997,
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000024,
+          0.9999999999999962
+        ],
+        "kv_scale": [
+          0.9999999999999993,
+          0.9999999999999983,
+          1.0000000000000013,
+          1.0000000000000049,
+          0.9999999999999993,
+          1.000000000000002,
+          1.000000000000003
+        ],
+        "zero_offset": [
+          1.839410728541389e-20,
+          4.158443500270479e-16,
+          -4.820184813996456e-18,
+          -8.47715925300915e-18,
+          1.8635827421648692e-18,
+          -2.5681175849981682e-17,
+          -1.0374011675678868e-17
+        ],
+        "torque_fit_rms": 1.6935365910188758,
+        "obs_noise_std": 0.0,
+        "target_obs_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "obs_bias_est": [
+        0.006104093790054277,
+        -0.0037913573323749006,
+        0.0038061229512095437
+      ],
+      "agent_source": "logs/cross_engine_objects_agent_obj_07.json",
+      "online_source": "logs/cross_engine_objects_online_obj_07.json",
+      "transferred_source": "logs/cross_engine_transfer60_objects_obj_07.json",
+      "episodes_per_seed": 20,
+      "online_analytic_accepted": false,
+      "online_space_obs_accepted": false,
+      "online_group_analytic_accepted": false,
+      "selected_initial_candidate": null,
+      "online_accept_reason": "rejected",
+      "theta_group_est": null,
+      "group_probe_info": null,
+      "confirm_seeds": [
+        2000,
+        2001,
+        2002
+      ],
+      "confirm_episodes_total": 60,
+      "acceptance_rule": {
+        "min_success_gain": 0.05,
+        "min_err_gain": 0.02,
+        "max_err_regress": 0.01
+      },
+      "ablation": {
+        "base": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        },
+        "obs_bias_only": {
+          "success": 0.0,
+          "mean_err": 0.7186322266202966
+        },
+        "space_only": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        },
+        "analytic": {
+          "success": 0.0,
+          "mean_err": 0.7186322266202966
+        },
+        "online_adapted": {
+          "success": 0.0,
+          "mean_err": 0.7868767641729875
+        }
+      }
+    }
+  },
+  "notes": "Full combo (6) + objects (7) suites; group/object shifts and box/cylinder/sphere supported (curved primitives use box tabletop collision). Strict pooled confirmation: 3 seeds x 20 episodes = 60 confirmation episodes; accepts >=5% success gain with >=3 net wins and no >1cm mean-error regression, or >=2cm error gain without success loss. Official evaluations use 20 episodes x seeds 0/1/2 = 60 episodes/scenario (base/transfer/online/ablation all matched).",
+  "mean": {
+    "base": 0.26153846153846155,
+    "mujoco_transferred_agent": 0.5064102564102565,
+    "genesis_online_adapted": 0.5166666666666667,
+    "online_minus_transfer": 0.01025641025641022
+  },
+  "combo_mean": {
+    "base": 0.013888888888888888,
+    "mujoco_transferred_agent": 0.4527777777777778,
+    "genesis_online_adapted": 0.4527777777777778
+  },
+  "objects_mean": {
+    "base": 0.47380952380952385,
+    "mujoco_transferred_agent": 0.5523809523809523,
+    "genesis_online_adapted": 0.5714285714285714
+  },
+  "ablation_means": {
+    "base": {
+      "success": 0.26153846153846155,
+      "mean_err": 0.3009000143134666,
+      "n": 13
+    },
+    "obs_bias_only": {
+      "success": 0.2858974358974359,
+      "mean_err": 0.27643224648829806,
+      "n": 13
+    },
+    "space_only": {
+      "success": 0.2641025641025641,
+      "mean_err": 0.2989487914959846,
+      "n": 13
+    },
+    "analytic": {
+      "success": 0.45641025641025645,
+      "mean_err": 0.21778382759162015,
+      "n": 13
+    },
+    "group_analytic": {
+      "success": null,
+      "mean_err": null,
+      "n": 0
+    },
+    "online_adapted": {
+      "success": 0.5166666666666667,
+      "mean_err": 0.21858371850160996,
+      "n": 13
+    }
+  },
+  "acceptance_rule": {
+    "min_success_gain": 0.05,
+    "min_err_gain": 0.02,
+    "max_err_regress": 0.01
+  }
+}
