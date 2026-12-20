@@ -2,7 +2,7 @@
 
 **Zero-retraining robot policy adaptation across embodiments and physics engines via active calibration-to-weight patch compilation.**
 
-[English](#english) | [中文](#中文) | [📄 Citation / 引用](#-citation--引用) | [🎬 Videos / 视频](#-demo-videos--实验视频)
+[English](#english) | [中文](#中文) | [📄 Technical Report / 技术报告](TECHNICAL_REPORT.md) | [📄 Citation / 引用](#-citation--引用) | [🎬 Videos / 视频](#-demo-videos--实验视频)
 
 ---
 
@@ -67,6 +67,7 @@ logs/                        Selected result JSONs, summaries, policies, and vid
   cross_engine_online_policies/  Canonical Genesis adapted policies
 logs/*summary*.json          Machine-readable result summaries
 RESEARCH_SUMMARY.md          Concise research report
+TECHNICAL_REPORT.md          Full English technical report (academic format)
 ```
 
 ## 4. Experimental results
@@ -199,6 +200,7 @@ logs/                        精选结果 JSON、summary、策略与视频
   cross_engine_online_policies/   canonical Genesis adapted policies
 logs/*summary*.json          机器可读结果汇总
 RESEARCH_SUMMARY.md          简明研究总结
+TECHNICAL_REPORT.md          英文技术报告（学术格式）
 ```
 
 ## 4. 实验结果
